@@ -1,0 +1,30 @@
+{
+  "videoId": "iGZPZKH-vF8",
+  "title": "V-Speeds Explained in MSFS: V1, VR, V2, Vfe & Vref (MSFS A-Z)",
+  "description": "V1 is not your takeoff speed—it is your point of no return. Pull back too early or reject a takeoff one second too late after an engine failure, and you risk a tail strike or running straight off the end of the runway.\n\nWelcome back to MSFS A-Z, where we decode essential aviation concepts letter by letter in Microsoft Flight Simulator. Today, V is for V-Speeds. Using the Airbus A320neo, we break down the five critical airspeed bugs on your PFD speed tape—V1, VR, V2, Vfe, and Vref—showing how each speed protects your aircraft during takeoff, engine failure, approach, and landing.\n\nWhat you will learn in this episode:\n\n- V1 (Takeoff Decision Speed): Why crossing V1 legally and physically commits you to flying, even with an engine on fire.\n- VR (Rotation Speed): How rotating smoothly at 2.5° to 3° per second prevents tail strikes and builds clean lift.\n- V2 (Takeoff Safety Speed): How to pitch and hold V2 to guarantee obstacle clearance during a single-engine climb out.\n- Live A320neo Engine Failure Demo: Comparing a late rejected takeoff vs. continuing safely on one engine after V1.\n- Vfe (Maximum Flap Extended Speed): Reading the red-and-black barber pole and green dot to avoid flap overspeed locks and aircraft overstress.\n- Vref (Landing Reference Speed): Calculating 1.3x stall speed to cross the threshold at 50 ft without floating or stalling.\n\n⏱️ Chapters\n0:00 - Why V1 isn't your takeoff speed\n0:42 - How your EFB and MCDU calculate takeoff speeds\n1:02 - V1 explained: Takeoff decision speed & point of no return\n1:38 - VR explained: Rotation speed & avoiding tail strikes\n2:26 - V2 explained: Takeoff safety speed & single-engine climb\n2:55- Live A320neo test: Late rejected takeoff after V1\n3:44- Live A320neo test: Single-engine takeoff at V1 & holding V2\n4:48 - Vfe explained: Maximum flap extended speed & barber pole\n5:34- Vref explained: Landing reference speed & threshold approach\n6:18 - How to recover from an aerodynamic upset at cruise (UPRT)\n\nMissed the previous episode on Upset Prevention and Recovery Training (UPRT)? Watch it here https://youtu.be/ZyKI_g06oGU to learn how to recover cleanly when turbulence pushes your aircraft outside its safe flight envelope at cruise speed.\n\n🌐 More Flight Sim Guides & Tools: https://highintheflightsimsky.nl\n💬 Join the HFS Sky Lounge Discord: https://discord.gg/J3tZyhceUM\n\n✈️ About This Series\nThe MSFS Alphabet is designed to help you become a better virtual pilot, one letter at a time. From Ailerons to Zero‑Fuel Weight, we break down the aviation concepts, physics, and systems every flight simmer should understand.\n\n#MSFS #MicrosoftFlightSimulator #AviationExplained #FlightSimTutorial #AirbusA320",
+  "thumbnail": "https://i.ytimg.com/vi/iGZPZKH-vF8/sddefault.jpg",
+  "thumbnailMedium": "https://i.ytimg.com/vi/iGZPZKH-vF8/mqdefault.jpg",
+  "publishedAt": "2026-12-01T19:00:29.000Z",
+  "duration": 408,
+  "viewCount": 93,
+  "tags": [
+    "msfs v speeds explained",
+    "v1 vr v2 explained",
+    "what is v1 vr v2",
+    "msfs a to z",
+    "microsoft flight simulator tutorial",
+    "airliner takeoff speeds explained",
+    "vfe maximum flap extended speed",
+    "vref landing speed explained",
+    "rejected takeoff v1 engine failure",
+    "a320neo takeoff tutorial msfs",
+    "how to avoid tail strike msfs",
+    "pfd speed tape explained",
+    "high in the flightsim sky",
+    "flight simulator aviation basics",
+    "msfs 2024 beginner guide",
+    "msfs 2020 airliner tutorial",
+    "takeoff safety speed v2"
+  ],
+  "featured": false
+}
