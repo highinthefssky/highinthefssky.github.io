@@ -1,0 +1,28 @@
+{
+  "videoId": "Yk8gX5-so20",
+  "title": "PBR, AO, and LOD in MSFS graphics explained",
+  "description": "Understand PBR, AO, and LOD in Microsoft Flight Simulator so you can spot why add-ons look realistic, how shadows ground cockpits, and what drives FPS and pop-in.\n\nIn this breakdown for Microsoft Flight Simulator, we unpack three terms developers bring up all the time—PBR (physically based rendering), AO (ambient occlusion), and LOD (level of detail)—and show how they shape every flight. Starting with PBR, we look at how metallic and roughness maps control light response across bare metal, painted skins, glass, and weathered surfaces from dawn to dusk. Next, we cover ambient occlusion and how localized contact shadows in tight creases, wheel wells, and cockpit switches keep parts from looking weightless or floating. Finally, we examine LOD stages at busy airports, during VFR flights, and in VR—explaining how stepping down geometry with distance protects frame rates while avoiding aggressive pop-in or oversimplified nearby objects. At the end, we also look ahead to WASM, L/vars, events, and SimConnect.\n\n00:00 - Why PBR, AO, and LOD matter in MSFS\n00:22 - PBR: metallic and roughness explained\n01:36 - AO: contact shadows and depth\n02:44 - LOD: FPS, VR, and pop-in\n03:44 - Community question and next up\n\n🔗 Connect with the channel\n- Subscribe to stay informed for new videos released: https://bit.ly/4ev0A35\n- Join our Discord / Community: https://discord.gg/J3tZyhceUM\n\n🛠️ About This Series\nWant to understand what aircraft and scenery developers are actually talking about in release notes and dev blogs? In this series, we translate complex flight simulator development and graphics terminology into plain language so you know how every feature affects visuals, realism, and performance on your screen.",
+  "thumbnail": "https://i.ytimg.com/vi/Yk8gX5-so20/sddefault.jpg",
+  "thumbnailMedium": "https://i.ytimg.com/vi/Yk8gX5-so20/mqdefault.jpg",
+  "publishedAt": "2026-12-04T22:05:55.000Z",
+  "duration": 248,
+  "viewCount": 180,
+  "tags": [
+    "microsoft flight simulator",
+    "msfs",
+    "pbr ambient occlusion lod",
+    "physically based rendering msfs",
+    "ambient occlusion flight simulator",
+    "level of detail msfs",
+    "msfs pop in fix",
+    "msfs vr performance",
+    "flight simulator graphics explained",
+    "msfs fps optimization",
+    "pbr metallic roughness",
+    "ambient occlusion contact shadows",
+    "lod stages flight sim",
+    "vfr flight simulator",
+    "wasm lvars simconnect"
+  ],
+  "featured": false
+}
