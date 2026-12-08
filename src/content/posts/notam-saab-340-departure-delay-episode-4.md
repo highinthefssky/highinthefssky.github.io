@@ -1,7 +1,7 @@
 ---
 title: "\u26a0\ufe0f NOTAM: Saab 340 Departure Delay \u2013 Episode 4"
 description: "\u26a0\ufe0f NOTAM: Saab 340 Departure Delay \u2013 Episode 4  To: All Virtual Aviators & Saab Enthusiasts  From: The Flight Deck  Subject: Ground Stop on Episode 4 \u2013 \"Beyond"
-publishedAt: "2026-04-09"
+publishedAt: "2026-04-12"
 tags: ["community", "youtube"]
 draft: false
 ---
