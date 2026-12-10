@@ -3,14 +3,92 @@
     "id": "Ugkx6kF4vT0iFAqN76ti63dP1xtLPjSNI6Ta",
     "text": "🛫 Simmer's Quick Check: During engine start on a turboprop like the Daher TBM 930 or Pilatus PC-12, your ITT (Interstage Turbine Temperature) rapidly spikes toward the redline while Ng is still sluggish below 12%. What is your immediate memory item?\n\n📺 Master the Flight Deck:\nTurboprop turbine damage in flight simulation is costly if you run realism addons, but knowing how to recognize a hung or hot start within 3 seconds will save your engine every time.\nWatch the full guide here: https://www.youtube.com/playlist?list...",
     "published_relative": "2 months ago",
-    "published_date": "2026-10-10",
+    "published_date": "2026-10-11",
     "url": "https://www.youtube.com/post/Ugkx6kF4vT0iFAqN76ti63dP1xtLPjSNI6Ta",
     "likes": "0",
     "comments": "0",
     "images": null,
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-09T20:15:47.666695Z"
+    "scraped_at": "2026-12-10T13:47:03.077818Z"
+  },
+  {
+    "id": "UgkxQ1Vl0oNoEwWlAQa_ZiPlh3L62jvxKCKT",
+    "text": "🛫 Simmer's Quick Check: You are climbing out of a busy airport and just passed the local Transition Altitude (TA). Your altimeter is currently set to the local QNH given by ATIS.\n\n​To ensure vertical separation from other aircraft operating at higher flight levels, what is your next immediate action on the barometric altimeter?\n\n​📺 Master the Flight Deck:\n\nEver wondered why flying on local QNH at high altitudes can lead to dangerous altimeter errors or airspace busts?\n\nWatch the full guide here: https://youtu.be/6nKqRSDbzyE",
+    "published_relative": "4 months ago",
+    "published_date": "2026-08-12",
+    "url": "https://www.youtube.com/post/UgkxQ1Vl0oNoEwWlAQa_ZiPlh3L62jvxKCKT",
+    "likes": "8",
+    "comments": "0",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-10T13:47:03.077798Z"
+  },
+  {
+    "id": "UgkxnNNZFBXx1TLWzJCby831JbaRNsLwFsiz",
+    "text": "🛫 Simmer's Quick Check: You are on final approach in a strong left crosswind (270 degrees at 18 knots onto Runway 36). You are flying the Wing-Low (Sideslip) method into the flare.Which primary flight control inputs must you apply simultaneously to maintain runway centerline and track alignment?\n\n📺 Master the Flight Deck:Tired of sideloading your gear or veering into the grass during stormy landings? \n\nMaster the art of the crab-to-de-crab and sideslip techniques in our deep-dive crosswind tutorial!Watch the full guide here: [https://youtu.be/hzyEc7Xqwok",
+    "published_relative": "2 months ago",
+    "published_date": "2026-10-11",
+    "url": "https://www.youtube.com/post/UgkxnNNZFBXx1TLWzJCby831JbaRNsLwFsiz",
+    "likes": "5",
+    "comments": "2",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-10T13:47:03.077778Z"
+  },
+  {
+    "id": "UgkxbRQaJz_I0Hc7JUJ6_1YY-TKEFHzg_7M7",
+    "text": "You step into a cold-and-dark cockpit of an airliner you've never flown before. Instead of staring blankly at hundreds of switches or memorizing a 20-page checklist, what is the golden scanning rule used by real-world crews to power up the overhead panel logically?\n\n📺 Master the Flight Deck:\nStop hunting for switches one by one. Once you understand the systematic flow pattern shared across Boeing, Airbus, and regional jets, you can get any airliner powered up in under 2 minutes.\n\n\nWatch the full guide here: https://youtu.be/g5awgjo-KHQ",
+    "published_relative": "1 month ago",
+    "published_date": "2026-11-10",
+    "url": "https://www.youtube.com/post/UgkxbRQaJz_I0Hc7JUJ6_1YY-TKEFHzg_7M7",
+    "likes": "1",
+    "comments": "2",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-10T13:47:03.077767Z"
+  },
+  {
+    "id": "UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
+    "text": "You are planning an IFR flight into your destination airport and spot this line in the briefing package:Q) ... /QMRLC/ ... A) EGLL ... E) RWY 09R/27L CLSD DUE WIP\n\nWhat does this NOTAM mean for your arrival planning?\n\n📺 Master the Flight Deck:\nDon't let cryptic abbreviations ruin a 2-hour flight. Decode runway closures, taxiway outages, and unserviceable NAVAIDs before you push back.\nWatch the full 30-second decode guide here: https://youtu.be/gOFnS4pz0ww",
+    "published_relative": "1 month ago",
+    "published_date": "2026-11-10",
+    "url": "https://www.youtube.com/post/UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
+    "likes": "0",
+    "comments": "0",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-10T13:47:03.077708Z"
+  },
+  {
+    "id": "UgkxSWNGnVqQK_ccEIgfgQhb0TFgDBXEKj8H",
+    "text": "🛫 Simmer's Quick Check: You are vectored for an ILS approach and ATC leaves you high on the profile. As you approach the final approach fix from above the published glidepath, your Glideslope (GS) indicator suddenly captures and begins commanding a steep pitch down.\n\nWhat critical risk should you immediately watch out for?\n\n📺 Master the Flight Deck:\nCapturing the ILS from above isn’t just tricky—it can lead to dangerous autopilot traps if you aren’t monitoring your DME and altitudes. Learn how to safely intercept or recover high approaches in our full guide!\nWatch the full guide here: https://youtu.be/Pj0q7eNcsdE",
+    "published_relative": "3 months ago",
+    "published_date": "2026-09-11",
+    "url": "https://www.youtube.com/post/UgkxSWNGnVqQK_ccEIgfgQhb0TFgDBXEKj8H",
+    "likes": "2",
+    "comments": "0",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-10T13:47:03.077696Z"
+  },
+  {
+    "id": "UgkxGEg3tHdEVhXAVncmxGQJLf4yTjbDpb49",
+    "text": "🛫 Simmer's Quick Check:\nYou are navigating inbound to a VOR station with your OBS dialed to 090° and a TO flag displayed. You notice your CDI (Course Deviation Indicator) needle is deflected to the RIGHT.\nTo intercepTurn LEFT to 060° (30° left intercept angle)t and lock onto the desired inbound course, which heading adjustment should you make?\n\n📺 Master the Flight Deck:\nReady to turn off the GPS moving map and navigate purely by radio waves? Learn how to tune, identify, twist, and execute clean radial interceptions in our full VOR breakdown!\n\nWatch the full guide here: https://youtu.be/9oc8t3xcWek",
+    "published_relative": "3 months ago",
+    "published_date": "2026-09-11",
+    "url": "https://www.youtube.com/post/UgkxGEg3tHdEVhXAVncmxGQJLf4yTjbDpb49",
+    "likes": "6",
+    "comments": "4",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-10T13:47:03.077614Z"
   },
   {
     "id": "UgkxguKtGtNz0jn5RUn4njdw2rEu4PnPonUm",
@@ -485,19 +563,6 @@
     "scraped_at": "2026-11-28T06:59:46.612722Z"
   },
   {
-    "id": "UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
-    "text": "You are planning an IFR flight into your destination airport and spot this line in the briefing package:Q) ... /QMRLC/ ... A) EGLL ... E) RWY 09R/27L CLSD DUE WIP\n\nWhat does this NOTAM mean for your arrival planning?\n\n📺 Master the Flight Deck:\nDon't let cryptic abbreviations ruin a 2-hour flight. Decode runway closures, taxiway outages, and unserviceable NAVAIDs before you push back.\nWatch the full 30-second decode guide here: https://youtu.be/gOFnS4pz0ww",
-    "published_relative": "13 days ago",
-    "published_date": "2026-11-07",
-    "url": "https://www.youtube.com/post/UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
-    "likes": "0",
-    "comments": "0",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-11-20T15:05:02.859319Z"
-  },
-  {
     "id": "UgkxWi4WrmbDMd6q7POyIxII1Ieq1mnH63Dk",
     "text": "🛫 Simmer's Quick Check: You are being vectored for an ILS approach on a 45° intercept angle at 3,000 ft. Your PFD shows the localizer needle starting to move inward, but the glideslope diamond is still pinned above center. Which autopilot mode sequence ensures a smooth, non-overshooting capture?\n\n📺 Master the Flight Deck:\nArming approach mode too early—or at an excessive intercept angle—can cause your flight director to violently S-turn or dive prematurely. Discover the standard airline-proven arming workflow in our glass cockpit deep dive.\nWatch the full guide here: https://youtu.be/Pj0q7eNcsdE",
     "published_relative": "1 month ago",
@@ -522,32 +587,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-11-20T00:24:55.517321Z"
-  },
-  {
-    "id": "UgkxnNNZFBXx1TLWzJCby831JbaRNsLwFsiz",
-    "text": "🛫 Simmer's Quick Check: You are on final approach in a strong left crosswind (270 degrees at 18 knots onto Runway 36). You are flying the Wing-Low (Sideslip) method into the flare.Which primary flight control inputs must you apply simultaneously to maintain runway centerline and track alignment?\n\n📺 Master the Flight Deck:Tired of sideloading your gear or veering into the grass during stormy landings? \n\nMaster the art of the crab-to-de-crab and sideslip techniques in our deep-dive crosswind tutorial!Watch the full guide here: [https://youtu.be/hzyEc7Xqwok",
-    "published_relative": "2 months ago",
-    "published_date": "2026-09-21",
-    "url": "https://www.youtube.com/post/UgkxnNNZFBXx1TLWzJCby831JbaRNsLwFsiz",
-    "likes": "5",
-    "comments": "2",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-11-20T00:24:55.517258Z"
-  },
-  {
-    "id": "UgkxQ1Vl0oNoEwWlAQa_ZiPlh3L62jvxKCKT",
-    "text": "🛫 Simmer's Quick Check: You are climbing out of a busy airport and just passed the local Transition Altitude (TA). Your altimeter is currently set to the local QNH given by ATIS.\n\n​To ensure vertical separation from other aircraft operating at higher flight levels, what is your next immediate action on the barometric altimeter?\n\n​📺 Master the Flight Deck:\n\nEver wondered why flying on local QNH at high altitudes can lead to dangerous altimeter errors or airspace busts?\n\nWatch the full guide here: https://youtu.be/6nKqRSDbzyE",
-    "published_relative": "3 months ago",
-    "published_date": "2026-08-22",
-    "url": "https://www.youtube.com/post/UgkxQ1Vl0oNoEwWlAQa_ZiPlh3L62jvxKCKT",
-    "likes": "8",
-    "comments": "0",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-11-20T00:24:55.517134Z"
   },
   {
     "id": "Ugkx_e3pqJz1uYwoJtj-2zaW6zJh-Ha1G5tm",
@@ -576,19 +615,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-11-13T05:49:25.099687Z"
-  },
-  {
-    "id": "UgkxbRQaJz_I0Hc7JUJ6_1YY-TKEFHzg_7M7",
-    "text": "You step into a cold-and-dark cockpit of an airliner you've never flown before. Instead of staring blankly at hundreds of switches or memorizing a 20-page checklist, what is the golden scanning rule used by real-world crews to power up the overhead panel logically?\n\n📺 Master the Flight Deck:\nStop hunting for switches one by one. Once you understand the systematic flow pattern shared across Boeing, Airbus, and regional jets, you can get any airliner powered up in under 2 minutes.\n\n\nWatch the full guide here: https://youtu.be/g5awgjo-KHQ",
-    "published_relative": "11 days ago",
-    "published_date": "2026-10-24",
-    "url": "https://www.youtube.com/post/UgkxbRQaJz_I0Hc7JUJ6_1YY-TKEFHzg_7M7",
-    "likes": "1",
-    "comments": "2",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-11-04T13:59:18.408071Z"
   },
   {
     "id": "Ugkx3F1Gj310_U0d0GSCTwh8JyZ0uFWTKlB1",
@@ -679,32 +705,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-10-02T12:09:00.491167Z"
-  },
-  {
-    "id": "UgkxGEg3tHdEVhXAVncmxGQJLf4yTjbDpb49",
-    "text": "🛫 Simmer's Quick Check:\nYou are navigating inbound to a VOR station with your OBS dialed to 090° and a TO flag displayed. You notice your CDI (Course Deviation Indicator) needle is deflected to the RIGHT.\nTo intercepTurn LEFT to 060° (30° left intercept angle)t and lock onto the desired inbound course, which heading adjustment should you make?\n\n📺 Master the Flight Deck:\nReady to turn off the GPS moving map and navigate purely by radio waves? Learn how to tune, identify, twist, and execute clean radial interceptions in our full VOR breakdown!\n\nWatch the full guide here: https://youtu.be/9oc8t3xcWek",
-    "published_relative": "1 month ago",
-    "published_date": "2026-09-01",
-    "url": "https://www.youtube.com/post/UgkxGEg3tHdEVhXAVncmxGQJLf4yTjbDpb49",
-    "likes": "4",
-    "comments": "4",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-10-01T22:29:03.485410Z"
-  },
-  {
-    "id": "UgkxSWNGnVqQK_ccEIgfgQhb0TFgDBXEKj8H",
-    "text": "🛫 Simmer's Quick Check: You are vectored for an ILS approach and ATC leaves you high on the profile. As you approach the final approach fix from above the published glidepath, your Glideslope (GS) indicator suddenly captures and begins commanding a steep pitch down.\n\nWhat critical risk should you immediately watch out for?\n\n📺 Master the Flight Deck:\nCapturing the ILS from above isn’t just tricky—it can lead to dangerous autopilot traps if you aren’t monitoring your DME and altitudes. Learn how to safely intercept or recover high approaches in our full guide!\nWatch the full guide here: https://youtu.be/Pj0q7eNcsdE",
-    "published_relative": "3 weeks ago",
-    "published_date": "2026-09-09",
-    "url": "https://www.youtube.com/post/UgkxSWNGnVqQK_ccEIgfgQhb0TFgDBXEKj8H",
-    "likes": "1",
-    "comments": "0",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-09-30T04:47:55.637787Z"
   },
   {
     "id": "UgkxHApMmPG4vs2eXaoBpJnJHNGb7a8G3C4P",

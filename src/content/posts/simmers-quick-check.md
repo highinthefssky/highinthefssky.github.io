@@ -1,7 +1,7 @@
 ---
 title: "\ud83d\udeeb Simmer's Quick Check:"
 description: "\ud83d\udeeb Simmer's Quick Check: You are navigating inbound to a VOR station with your OBS dialed to 090\u00b0 and a TO flag displayed. You notice your CDI (Course Deviation"
-publishedAt: "2026-09-01"
+publishedAt: "2026-09-11"
 tags: ["community", "youtube"]
 draft: false
 ---
@@ -16,4 +16,4 @@ Ready to turn off the GPS moving map and navigate purely by radio waves? Learn h
 Watch the full guide here: https://youtu.be/9oc8t3xcWek
 
 Original post: https://www.youtube.com/post/UgkxGEg3tHdEVhXAVncmxGQJLf4yTjbDpb49
-Likes: 4 | Comments: 4
+Likes: 6 | Comments: 4
