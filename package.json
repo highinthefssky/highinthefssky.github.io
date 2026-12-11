@@ -41,7 +41,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "tailwindcss": "^4.3.5",
-    "wrangler": "^4.170.0"
+    "wrangler": "^4.171.1"
   },
   "overrides": {
     "esbuild": "0.28.1",
