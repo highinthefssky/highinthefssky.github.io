@@ -1,7 +1,7 @@
 ---
 title: "\ud83d\udeeb Simmer's Quick Check:"
 description: "\ud83d\udeeb Simmer's Quick Check: You are navigating inbound to a VOR station with your OBS dialed to 090\u00b0 and a TO flag displayed. You notice your CDI (Course Deviation"
-publishedAt: "2026-09-11"
+publishedAt: "2026-09-13"
 tags: ["community", "youtube"]
 draft: false
 ---
