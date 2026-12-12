@@ -13,7 +13,50 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-12T05:29:18.446227Z"
+    "scraped_at": "2026-12-12T21:48:42.503378Z"
+  },
+  {
+    "id": "UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
+    "text": "✈️ Flight Deck Cheat Sheet: How to Bleed Off Energy on Descent\n\nEver find yourself screaming down the glidepath at 250 knots with idle thrust and speedbrakes deployed, wondering why the plane refuses to slow down? Energy management is one of the hardest skills to master in the sim—especially when simulator flight models and atmospheric drag get updated.\n\n📌 Key Takeaways:\n\nRule of 3 (Descent Planning): Multiply your altitude loss needed (in thousands of feet) by 3 to find your Top of Descent (TOD) distance in nautical miles. Add 5–10 NM extra purely for deceleration to 250 kts below 10,000 ft.\n\nLevel Off to Slow Down: If you are high and fast, do not try to descend and decelerate at the same time. Level off momentarily, trade altitude stability for airspeed decay, and configure flaps before pitching down again.\n\nDirty Before Steep: Extending the first stage of flaps or gear creates far more parasite drag at lower speeds than relying purely on speedbrakes at high IAS.\n\n📺 Watch the full breakdown on flight model drag changes and descent handling: https://youtu.be/Aav-AAqWFCA",
+    "published_relative": "1 month ago",
+    "published_date": "2026-11-12",
+    "url": "https://www.youtube.com/post/UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
+    "likes": "6",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/hqaWzTiaBmsThZEQu6JrlmKJ8_haNpY7K3eWIH1BSK8KOwAqL7BD61bwzqCM1jMCh5yt8StmTCrr=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-12T21:48:42.503364Z"
+  },
+  {
+    "id": "UgkxqV-_pCecN9s5rYHKofrsxm7BeqdQ01bo",
+    "text": "A0423/26 - NOTICE TO ALL FLIGHT SIMULATORS / YOUTUBE SUBSCRIBERS\n\nQ) MSFS / QMSFS / AZ / SERIES / IV / / /\nA) YOUTUBE COMMUNITY TAB\nB) 2603191400\nC) 2603191700 EST\nE) FLIGHT UPDATE / DELAY NOTIFICATION:\n\nTHE LATEST EPISODE OF THE MSFS A-Z SERIES, \"THE ART OF TRIM,\" HAS BEEN TEMPORARILY GROUNDED DUE TO UNANTICIPATED AIRCRAFT MAINTENANCE.\n\nPRODUCTION CREWS ENCOUNTERED TECH ISSUES IN THE RENDERING BAY DURING FINAL INSPECTION OF THE DUAL LIVE-DEMONSTRATION SEGMENTS (CESSNA 172 GA PITCH-HOLD-TRIM AND ADVANCED AIRSPEED CONFIGURATIONS). TO ENSURE FULL COMPLIANCE WITH HIGH-QUALITY BROADCAST STANDARDS, THE VIDEO RELEASE IS DELAYED BY A FEW HOURS.\n\n- EXPECTED SECTIONS INBOUND:\n- THE HOOK & HANDS-OFF FLIGHT\n- CORE AERODYNAMICS (ELEVATOR VS. TRIM TAB)\n- THE GOLDEN RULE (PITCH, HOLD, TRIM)\n- DEMO: GA DEPARTURE\n- ADVANCED AIRSPEED & CONFIGURATION BALLOONING\n- DEMO: FLAP DEPLOYMENT & GLIDESLOPE MANAGEMENT\n- COMMERCIAL AIRLINER SYSTEMS (BOEING MANUAL VS. AIRBUS FBW)\n\nREVISED ESTIMATED TIME OF DEPARTURE (ETD) IS DELAYED BY APPROX 2-3 HOURS. WE APOLOGIZE FOR THE INCONVENIENCE TO YOUR FLIGHT PLANNING.\n\nPREPARE YOUR REFRESHMENTS, DECIDE IF YOU ARE TEAM BOEING OR TEAM AIRBUS IN THE COMMENTS UPON ARRIVAL, AND STAND BY FOR TAXI.\n\nF) SURFACE\nG) FLIGHT LEVEL HIGH",
+    "published_relative": "6 months ago",
+    "published_date": "2026-06-15",
+    "url": "https://www.youtube.com/post/UgkxqV-_pCecN9s5rYHKofrsxm7BeqdQ01bo",
+    "likes": "3",
+    "comments": "0",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-12T21:48:42.503329Z"
+  },
+  {
+    "id": "UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
+    "text": "World Update 22: United States National Parks available!\nLooks like someone pushed the release button to early, wasn't this scheduled to be released on the 4th of July?",
+    "published_relative": "5 months ago",
+    "published_date": "2026-07-15",
+    "url": "https://www.youtube.com/post/UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
+    "likes": "8",
+    "comments": "2",
+    "images": [
+      "https://yt3.ggpht.com/Jca4NmdUzDyoemPRDXQXm-t5qasMawuSv4YcXIRuSk5eEBeSuoSr5QQs_mVu5FcJvuO0zIz9X1i01g=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-12T21:48:42.503313Z"
   },
   {
     "id": "UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
@@ -68,19 +111,6 @@
     "scraped_at": "2026-12-12T05:29:18.446099Z"
   },
   {
-    "id": "UgkxqV-_pCecN9s5rYHKofrsxm7BeqdQ01bo",
-    "text": "A0423/26 - NOTICE TO ALL FLIGHT SIMULATORS / YOUTUBE SUBSCRIBERS\n\nQ) MSFS / QMSFS / AZ / SERIES / IV / / /\nA) YOUTUBE COMMUNITY TAB\nB) 2603191400\nC) 2603191700 EST\nE) FLIGHT UPDATE / DELAY NOTIFICATION:\n\nTHE LATEST EPISODE OF THE MSFS A-Z SERIES, \"THE ART OF TRIM,\" HAS BEEN TEMPORARILY GROUNDED DUE TO UNANTICIPATED AIRCRAFT MAINTENANCE.\n\nPRODUCTION CREWS ENCOUNTERED TECH ISSUES IN THE RENDERING BAY DURING FINAL INSPECTION OF THE DUAL LIVE-DEMONSTRATION SEGMENTS (CESSNA 172 GA PITCH-HOLD-TRIM AND ADVANCED AIRSPEED CONFIGURATIONS). TO ENSURE FULL COMPLIANCE WITH HIGH-QUALITY BROADCAST STANDARDS, THE VIDEO RELEASE IS DELAYED BY A FEW HOURS.\n\n- EXPECTED SECTIONS INBOUND:\n- THE HOOK & HANDS-OFF FLIGHT\n- CORE AERODYNAMICS (ELEVATOR VS. TRIM TAB)\n- THE GOLDEN RULE (PITCH, HOLD, TRIM)\n- DEMO: GA DEPARTURE\n- ADVANCED AIRSPEED & CONFIGURATION BALLOONING\n- DEMO: FLAP DEPLOYMENT & GLIDESLOPE MANAGEMENT\n- COMMERCIAL AIRLINER SYSTEMS (BOEING MANUAL VS. AIRBUS FBW)\n\nREVISED ESTIMATED TIME OF DEPARTURE (ETD) IS DELAYED BY APPROX 2-3 HOURS. WE APOLOGIZE FOR THE INCONVENIENCE TO YOUR FLIGHT PLANNING.\n\nPREPARE YOUR REFRESHMENTS, DECIDE IF YOU ARE TEAM BOEING OR TEAM AIRBUS IN THE COMMENTS UPON ARRIVAL, AND STAND BY FOR TAXI.\n\nF) SURFACE\nG) FLIGHT LEVEL HIGH",
-    "published_relative": "6 months ago",
-    "published_date": "2026-06-14",
-    "url": "https://www.youtube.com/post/UgkxqV-_pCecN9s5rYHKofrsxm7BeqdQ01bo",
-    "likes": "3",
-    "comments": "0",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-11T08:59:53.040010Z"
-  },
-  {
     "id": "Ugkxj8C8VIupNprjIoYOTSV_gMJDpzueqF-J",
     "text": "✈️ Flight Deck Milestone: 6 Years High in the FlightSim Sky!\n\nSix years ago today, we pushed back from the gate with our very first video upload. From that first humble takeoff to mastering complex airliner flight decks, glass cockpits, and full VR setups, it has been an incredible journey sharing the skies with you.\n\n📌 Flight Log Highlights:\n\nThe Maiden Flight: 6 years of flight sim tutorials, aircraft breakdowns, and community livestreams.\n\nThe Hangar Fleet: Over 2,100+ videos published covering everything from basic VFR to advanced automation.\n\nThe Flight Crew: 7,200+ virtual pilots strong in our community hangar!\n\n📺 Revisit where the journey all began and check out our earliest flights vs. today: https://youtu.be/mnUZlC5KPVQ",
     "published_relative": "3 months ago",
@@ -109,21 +139,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-11T08:59:53.039659Z"
-  },
-  {
-    "id": "UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
-    "text": "World Update 22: United States National Parks available!\nLooks like someone pushed the release button to early, wasn't this scheduled to be released on the 4th of July?",
-    "published_relative": "5 months ago",
-    "published_date": "2026-07-14",
-    "url": "https://www.youtube.com/post/UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
-    "likes": "8",
-    "comments": "2",
-    "images": [
-      "https://yt3.ggpht.com/Jca4NmdUzDyoemPRDXQXm-t5qasMawuSv4YcXIRuSk5eEBeSuoSr5QQs_mVu5FcJvuO0zIz9X1i01g=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-11T08:59:53.039604Z"
   },
   {
     "id": "Ugkx6kF4vT0iFAqN76ti63dP1xtLPjSNI6Ta",
@@ -284,21 +299,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-08T17:53:55.094481Z"
-  },
-  {
-    "id": "UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
-    "text": "✈️ Flight Deck Cheat Sheet: How to Bleed Off Energy on Descent\n\nEver find yourself screaming down the glidepath at 250 knots with idle thrust and speedbrakes deployed, wondering why the plane refuses to slow down? Energy management is one of the hardest skills to master in the sim—especially when simulator flight models and atmospheric drag get updated.\n\n📌 Key Takeaways:\n\nRule of 3 (Descent Planning): Multiply your altitude loss needed (in thousands of feet) by 3 to find your Top of Descent (TOD) distance in nautical miles. Add 5–10 NM extra purely for deceleration to 250 kts below 10,000 ft.\n\nLevel Off to Slow Down: If you are high and fast, do not try to descend and decelerate at the same time. Level off momentarily, trade altitude stability for airspeed decay, and configure flaps before pitching down again.\n\nDirty Before Steep: Extending the first stage of flaps or gear creates far more parasite drag at lower speeds than relying purely on speedbrakes at high IAS.\n\n📺 Watch the full breakdown on flight model drag changes and descent handling: https://youtu.be/Aav-AAqWFCA",
-    "published_relative": "1 month ago",
-    "published_date": "2026-11-08",
-    "url": "https://www.youtube.com/post/UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
-    "likes": "6",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/hqaWzTiaBmsThZEQu6JrlmKJ8_haNpY7K3eWIH1BSK8KOwAqL7BD61bwzqCM1jMCh5yt8StmTCrr=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-08T17:53:55.094468Z"
   },
   {
     "id": "UgkxmXp9kg_FPWEPK-z0kvPoAWnSI4eU2_DX",
