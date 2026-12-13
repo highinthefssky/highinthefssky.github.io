@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       channel_url:
-        description: 'YouTube channel community URL (optional)'
+        description: 'YouTube channel Posts URL (legacy /community URLs also accepted; optional)'
         required: false
         default: ''
 
