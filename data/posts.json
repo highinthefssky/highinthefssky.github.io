@@ -1,5 +1,50 @@
 [
   {
+    "id": "UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
+    "text": "World Update 22: United States National Parks available!\nLooks like someone pushed the release button to early, wasn't this scheduled to be released on the 4th of July?",
+    "published_relative": "5 months ago",
+    "published_date": "2026-07-19",
+    "url": "https://www.youtube.com/post/UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
+    "likes": "8",
+    "comments": "2",
+    "images": [
+      "https://yt3.ggpht.com/Jca4NmdUzDyoemPRDXQXm-t5qasMawuSv4YcXIRuSk5eEBeSuoSr5QQs_mVu5FcJvuO0zIz9X1i01g=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-16T05:43:18.725825Z"
+  },
+  {
+    "id": "UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
+    "text": "✈️ Flight Deck Cheat Sheet: How to Bleed Off Energy on Descent\n\nEver find yourself screaming down the glidepath at 250 knots with idle thrust and speedbrakes deployed, wondering why the plane refuses to slow down? Energy management is one of the hardest skills to master in the sim—especially when simulator flight models and atmospheric drag get updated.\n\n📌 Key Takeaways:\n\nRule of 3 (Descent Planning): Multiply your altitude loss needed (in thousands of feet) by 3 to find your Top of Descent (TOD) distance in nautical miles. Add 5–10 NM extra purely for deceleration to 250 kts below 10,000 ft.\n\nLevel Off to Slow Down: If you are high and fast, do not try to descend and decelerate at the same time. Level off momentarily, trade altitude stability for airspeed decay, and configure flaps before pitching down again.\n\nDirty Before Steep: Extending the first stage of flaps or gear creates far more parasite drag at lower speeds than relying purely on speedbrakes at high IAS.\n\n📺 Watch the full breakdown on flight model drag changes and descent handling: https://youtu.be/Aav-AAqWFCA",
+    "published_relative": "1 month ago",
+    "published_date": "2026-11-16",
+    "url": "https://www.youtube.com/post/UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
+    "likes": "6",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/hqaWzTiaBmsThZEQu6JrlmKJ8_haNpY7K3eWIH1BSK8KOwAqL7BD61bwzqCM1jMCh5yt8StmTCrr=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-16T05:43:18.725770Z"
+  },
+  {
+    "id": "UgkxyqxF1qH8dUsnFFkDGje_0wY9E156J8ot",
+    "text": "✈️ Flight Deck Cheat Sheet: PFD Speed Trend Vectors\n\n​Ever find yourself constantly chasing target airspeed on short final during manual approaches? That magenta line extending from your speed bug on the Primary Flight Display (PFD) is your most powerful tool for smooth, proactive airspeed management.\n\n​📌 Key Takeaways:\n\n​The 6-Second Prediction: The length of the magenta vector line indicates where your airspeed will be in exactly 6 seconds if your current acceleration or deceleration rate remains constant.\n\n​Anticipate, Don't React: Instead of waiting for your airspeed to drop or overshoot, use the vector's growth to make small, proactive pitch and power adjustments before the speed deviation actually occurs.\n\n​Targeting V_{APP} on Final: To maintain a stabilized approach, aim to keep the tip of the trend vector resting directly on your target approach speed—eliminating wild throttle adjustments on short final.\n\n​📺 Watch the full breakdown in action: https://youtu.be/1srGO9HEXs8",
+    "published_relative": "4 months ago",
+    "published_date": "2026-08-18",
+    "url": "https://www.youtube.com/post/UgkxyqxF1qH8dUsnFFkDGje_0wY9E156J8ot",
+    "likes": "2",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/N7mJ1REB4XqQjEjMy784m4Yw-2RTLtKHy_kgf2ilEQIshtcYGghawFAE2GLHOUAbMIG1xMGmwglnyuw=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-16T05:43:18.725734Z"
+  },
+  {
     "id": "Ugkx6kF4vT0iFAqN76ti63dP1xtLPjSNI6Ta",
     "text": "🛫 Simmer's Quick Check: During engine start on a turboprop like the Daher TBM 930 or Pilatus PC-12, your ITT (Interstage Turbine Temperature) rapidly spikes toward the redline while Ng is still sluggish below 12%. What is your immediate memory item?\n\n📺 Master the Flight Deck:\nTurboprop turbine damage in flight simulation is costly if you run realism addons, but knowing how to recognize a hung or hot start within 3 seconds will save your engine every time.\nWatch the full guide here: https://www.youtube.com/playlist?list...",
     "published_relative": "2 months ago",
@@ -144,21 +189,6 @@
     "scraped_at": "2026-12-15T09:46:46.814707Z"
   },
   {
-    "id": "UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
-    "text": "✈️ Flight Deck Cheat Sheet: How to Bleed Off Energy on Descent\n\nEver find yourself screaming down the glidepath at 250 knots with idle thrust and speedbrakes deployed, wondering why the plane refuses to slow down? Energy management is one of the hardest skills to master in the sim—especially when simulator flight models and atmospheric drag get updated.\n\n📌 Key Takeaways:\n\nRule of 3 (Descent Planning): Multiply your altitude loss needed (in thousands of feet) by 3 to find your Top of Descent (TOD) distance in nautical miles. Add 5–10 NM extra purely for deceleration to 250 kts below 10,000 ft.\n\nLevel Off to Slow Down: If you are high and fast, do not try to descend and decelerate at the same time. Level off momentarily, trade altitude stability for airspeed decay, and configure flaps before pitching down again.\n\nDirty Before Steep: Extending the first stage of flaps or gear creates far more parasite drag at lower speeds than relying purely on speedbrakes at high IAS.\n\n📺 Watch the full breakdown on flight model drag changes and descent handling: https://youtu.be/Aav-AAqWFCA",
-    "published_relative": "1 month ago",
-    "published_date": "2026-11-15",
-    "url": "https://www.youtube.com/post/UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
-    "likes": "6",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/hqaWzTiaBmsThZEQu6JrlmKJ8_haNpY7K3eWIH1BSK8KOwAqL7BD61bwzqCM1jMCh5yt8StmTCrr=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-15T09:46:46.814682Z"
-  },
-  {
     "id": "UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
     "text": "You are planning an IFR flight into your destination airport and spot this line in the briefing package:Q) ... /QMRLC/ ... A) EGLL ... E) RWY 09R/27L CLSD DUE WIP\n\nWhat does this NOTAM mean for your arrival planning?\n\n📺 Master the Flight Deck:\nDon't let cryptic abbreviations ruin a 2-hour flight. Decode runway closures, taxiway outages, and unserviceable NAVAIDs before you push back.\nWatch the full 30-second decode guide here: https://youtu.be/gOFnS4pz0ww",
     "published_relative": "1 month ago",
@@ -185,21 +215,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-15T09:46:46.814626Z"
-  },
-  {
-    "id": "UgkxyqxF1qH8dUsnFFkDGje_0wY9E156J8ot",
-    "text": "✈️ Flight Deck Cheat Sheet: PFD Speed Trend Vectors\n\n​Ever find yourself constantly chasing target airspeed on short final during manual approaches? That magenta line extending from your speed bug on the Primary Flight Display (PFD) is your most powerful tool for smooth, proactive airspeed management.\n\n​📌 Key Takeaways:\n\n​The 6-Second Prediction: The length of the magenta vector line indicates where your airspeed will be in exactly 6 seconds if your current acceleration or deceleration rate remains constant.\n\n​Anticipate, Don't React: Instead of waiting for your airspeed to drop or overshoot, use the vector's growth to make small, proactive pitch and power adjustments before the speed deviation actually occurs.\n\n​Targeting V_{APP} on Final: To maintain a stabilized approach, aim to keep the tip of the trend vector resting directly on your target approach speed—eliminating wild throttle adjustments on short final.\n\n​📺 Watch the full breakdown in action: https://youtu.be/1srGO9HEXs8",
-    "published_relative": "3 months ago",
-    "published_date": "2026-09-15",
-    "url": "https://www.youtube.com/post/UgkxyqxF1qH8dUsnFFkDGje_0wY9E156J8ot",
-    "likes": "2",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/N7mJ1REB4XqQjEjMy784m4Yw-2RTLtKHy_kgf2ilEQIshtcYGghawFAE2GLHOUAbMIG1xMGmwglnyuw=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-14T07:29:55.274878Z"
   },
   {
     "id": "UgkxFQqVaAqKk8gqbK8dWbUa8kgNhVaNfCek",
@@ -274,21 +289,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-14T07:29:55.274749Z"
-  },
-  {
-    "id": "UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
-    "text": "World Update 22: United States National Parks available!\nLooks like someone pushed the release button to early, wasn't this scheduled to be released on the 4th of July?",
-    "published_relative": "5 months ago",
-    "published_date": "2026-07-17",
-    "url": "https://www.youtube.com/post/UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
-    "likes": "8",
-    "comments": "2",
-    "images": [
-      "https://yt3.ggpht.com/Jca4NmdUzDyoemPRDXQXm-t5qasMawuSv4YcXIRuSk5eEBeSuoSr5QQs_mVu5FcJvuO0zIz9X1i01g=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-14T07:29:55.274734Z"
   },
   {
     "id": "UgkxguKtGtNz0jn5RUn4njdw2rEu4PnPonUm",
