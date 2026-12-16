@@ -1,5 +1,93 @@
 [
   {
+    "id": "UgkxAdgnKiL2nvj8NU3ig4mjHMwArx-HoZB3",
+    "text": "✈️ Flight Deck Cheat Sheet: Decoding Wind & Altimeter Traps in METARs\n\nLooking at METAR KJFK 201851Z 31015G25KT 270V350 10SM BKN040 18/09 A2992? Misreading just one group can mean the difference between a butter landing and a runway excursion with a severe crosswind.\n\n📌 Key Takeaways:\n\nTrue vs. Magnetic Winds: METAR wind reports are referenced to True North (\"If you read it, it's True\"). When ATC gives you runway surface winds over the radio, they are referenced to Magnetic North (\"If you hear it, it's Magnetic\").\n\nVariable Wind Spreads (270V350): Don't just plan for the mean direction (310°). Watch the swing—your headwind can instantly turn into a strong gusting crosswind component right at flare height.\n\nAltimeter Settings (A2992 vs Q1013): In North America, pressure is given in inches of mercury (A2992 = 29.92 inHg). Overseas, it's given in Hectopascals/QNH (e.g., Q1013). Setting 29.92 when local QNH is 1002 hPa can put your indicated altitude hundreds of feet off from true terrain elevation!\n\n📺 Watch the full breakdown to avoid critical approach mistakes: https://youtu.be/Sb4PHX2yQ2Q",
+    "published_relative": "1 month ago",
+    "published_date": "2026-11-16",
+    "url": "https://www.youtube.com/post/UgkxAdgnKiL2nvj8NU3ig4mjHMwArx-HoZB3",
+    "likes": "7",
+    "comments": "2",
+    "images": [
+      "https://yt3.ggpht.com/RWzaWK85xc64rhUczE2ejQQQB8iFdQ30To1Z6eAhy6qeSAoF7T9p8M2qP0xA451EL9tDJRstdJrZxg=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-16T23:51:48.445530Z"
+  },
+  {
+    "id": "UgkxnUl7PCImi7MAIoFB8M1w_UXFIjI8ErxS",
+    "text": "✈️ Flight Deck Cheat Sheet: The 3:1 Rule for Top of Descent (TOD)\n\nStruggling to calculate your descent without an active VNAV profile? Whether you fly a steam-gauge Cessna, a modern turboprop, or an airliner, the classic 3:1 rule guarantees you never end up 5,000 ft too high on final.\n\n📌 Key Takeaways:\n\nThe Distance Formula (Altitude to Lose × 3): Drop the last three zeros of your altitude to lose, then multiply by 3. If you are cruising at FL240 and need to enter the pattern at 2,000 ft (22,000 ft to lose: 22 × 3), your Top of Descent is 66 nautical miles out.\n\nThe Descent Rate Formula (Groundspeed × 5): Take your current groundspeed and multiply by 5 (or divide by 2 and add a zero). At a 240-knot groundspeed, aim for roughly 1,200 fpm on the vertical speed indicator.\n\nThe Buffer Factor: Always add 5 to 10 nautical miles to your calculated TOD distance to comfortably decelerate and configure flaps/gear before reaching the initial approach fix.\n\n📺 Watch the full breakdown in action: https://youtu.be/MCbT-90kDl8",
+    "published_relative": "2 months ago",
+    "published_date": "2026-10-17",
+    "url": "https://www.youtube.com/post/UgkxnUl7PCImi7MAIoFB8M1w_UXFIjI8ErxS",
+    "likes": "9",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/UkM3TtSMEJ2r5u8SChSLqLWOSUxZUPjaLVqNou0xz_dhXho96gwwUePiB6peFSqqMuGaQDxXQkxo=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-16T23:51:48.445478Z"
+  },
+  {
+    "id": "UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
+    "text": "✈️ Flight Deck Cheat Sheet: How to Bleed Off Energy on Descent\n\nEver find yourself screaming down the glidepath at 250 knots with idle thrust and speedbrakes deployed, wondering why the plane refuses to slow down? Energy management is one of the hardest skills to master in the sim—especially when simulator flight models and atmospheric drag get updated.\n\n📌 Key Takeaways:\n\nRule of 3 (Descent Planning): Multiply your altitude loss needed (in thousands of feet) by 3 to find your Top of Descent (TOD) distance in nautical miles. Add 5–10 NM extra purely for deceleration to 250 kts below 10,000 ft.\n\nLevel Off to Slow Down: If you are high and fast, do not try to descend and decelerate at the same time. Level off momentarily, trade altitude stability for airspeed decay, and configure flaps before pitching down again.\n\nDirty Before Steep: Extending the first stage of flaps or gear creates far more parasite drag at lower speeds than relying purely on speedbrakes at high IAS.\n\n📺 Watch the full breakdown on flight model drag changes and descent handling: https://youtu.be/Aav-AAqWFCA",
+    "published_relative": "1 month ago",
+    "published_date": "2026-11-16",
+    "url": "https://www.youtube.com/post/UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
+    "likes": "6",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/hqaWzTiaBmsThZEQu6JrlmKJ8_haNpY7K3eWIH1BSK8KOwAqL7BD61bwzqCM1jMCh5yt8StmTCrr=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-16T23:51:48.445428Z"
+  },
+  {
+    "id": "UgkxqV-_pCecN9s5rYHKofrsxm7BeqdQ01bo",
+    "text": "A0423/26 - NOTICE TO ALL FLIGHT SIMULATORS / YOUTUBE SUBSCRIBERS\n\nQ) MSFS / QMSFS / AZ / SERIES / IV / / /\nA) YOUTUBE COMMUNITY TAB\nB) 2603191400\nC) 2603191700 EST\nE) FLIGHT UPDATE / DELAY NOTIFICATION:\n\nTHE LATEST EPISODE OF THE MSFS A-Z SERIES, \"THE ART OF TRIM,\" HAS BEEN TEMPORARILY GROUNDED DUE TO UNANTICIPATED AIRCRAFT MAINTENANCE.\n\nPRODUCTION CREWS ENCOUNTERED TECH ISSUES IN THE RENDERING BAY DURING FINAL INSPECTION OF THE DUAL LIVE-DEMONSTRATION SEGMENTS (CESSNA 172 GA PITCH-HOLD-TRIM AND ADVANCED AIRSPEED CONFIGURATIONS). TO ENSURE FULL COMPLIANCE WITH HIGH-QUALITY BROADCAST STANDARDS, THE VIDEO RELEASE IS DELAYED BY A FEW HOURS.\n\n- EXPECTED SECTIONS INBOUND:\n- THE HOOK & HANDS-OFF FLIGHT\n- CORE AERODYNAMICS (ELEVATOR VS. TRIM TAB)\n- THE GOLDEN RULE (PITCH, HOLD, TRIM)\n- DEMO: GA DEPARTURE\n- ADVANCED AIRSPEED & CONFIGURATION BALLOONING\n- DEMO: FLAP DEPLOYMENT & GLIDESLOPE MANAGEMENT\n- COMMERCIAL AIRLINER SYSTEMS (BOEING MANUAL VS. AIRBUS FBW)\n\nREVISED ESTIMATED TIME OF DEPARTURE (ETD) IS DELAYED BY APPROX 2-3 HOURS. WE APOLOGIZE FOR THE INCONVENIENCE TO YOUR FLIGHT PLANNING.\n\nPREPARE YOUR REFRESHMENTS, DECIDE IF YOU ARE TEAM BOEING OR TEAM AIRBUS IN THE COMMENTS UPON ARRIVAL, AND STAND BY FOR TAXI.\n\nF) SURFACE\nG) FLIGHT LEVEL HIGH",
+    "published_relative": "6 months ago",
+    "published_date": "2026-06-19",
+    "url": "https://www.youtube.com/post/UgkxqV-_pCecN9s5rYHKofrsxm7BeqdQ01bo",
+    "likes": "3",
+    "comments": "0",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-16T23:51:48.445415Z"
+  },
+  {
+    "id": "UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
+    "text": "World Update 22: United States National Parks available!\nLooks like someone pushed the release button to early, wasn't this scheduled to be released on the 4th of July?",
+    "published_relative": "5 months ago",
+    "published_date": "2026-07-19",
+    "url": "https://www.youtube.com/post/UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
+    "likes": "8",
+    "comments": "2",
+    "images": [
+      "https://yt3.ggpht.com/Jca4NmdUzDyoemPRDXQXm-t5qasMawuSv4YcXIRuSk5eEBeSuoSr5QQs_mVu5FcJvuO0zIz9X1i01g=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-16T23:51:48.445372Z"
+  },
+  {
+    "id": "UgkxyqxF1qH8dUsnFFkDGje_0wY9E156J8ot",
+    "text": "✈️ Flight Deck Cheat Sheet: PFD Speed Trend Vectors\n\n​Ever find yourself constantly chasing target airspeed on short final during manual approaches? That magenta line extending from your speed bug on the Primary Flight Display (PFD) is your most powerful tool for smooth, proactive airspeed management.\n\n​📌 Key Takeaways:\n\n​The 6-Second Prediction: The length of the magenta vector line indicates where your airspeed will be in exactly 6 seconds if your current acceleration or deceleration rate remains constant.\n\n​Anticipate, Don't React: Instead of waiting for your airspeed to drop or overshoot, use the vector's growth to make small, proactive pitch and power adjustments before the speed deviation actually occurs.\n\n​Targeting V_{APP} on Final: To maintain a stabilized approach, aim to keep the tip of the trend vector resting directly on your target approach speed—eliminating wild throttle adjustments on short final.\n\n​📺 Watch the full breakdown in action: https://youtu.be/1srGO9HEXs8",
+    "published_relative": "4 months ago",
+    "published_date": "2026-08-18",
+    "url": "https://www.youtube.com/post/UgkxyqxF1qH8dUsnFFkDGje_0wY9E156J8ot",
+    "likes": "2",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/N7mJ1REB4XqQjEjMy784m4Yw-2RTLtKHy_kgf2ilEQIshtcYGghawFAE2GLHOUAbMIG1xMGmwglnyuw=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-16T23:51:48.445327Z"
+  },
+  {
     "id": "UgkxSWNGnVqQK_ccEIgfgQhb0TFgDBXEKj8H",
     "text": "🛫 Simmer's Quick Check: You are vectored for an ILS approach and ATC leaves you high on the profile. As you approach the final approach fix from above the published glidepath, your Glideslope (GS) indicator suddenly captures and begins commanding a steep pitch down.\n\nWhat critical risk should you immediately watch out for?\n\n📺 Master the Flight Deck:\nCapturing the ILS from above isn’t just tricky—it can lead to dangerous autopilot traps if you aren’t monitoring your DME and altitudes. Learn how to safely intercept or recover high approaches in our full guide!\nWatch the full guide here: https://youtu.be/Pj0q7eNcsdE",
     "published_relative": "3 months ago",
@@ -63,51 +151,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-16T16:52:38.400567Z"
-  },
-  {
-    "id": "UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
-    "text": "World Update 22: United States National Parks available!\nLooks like someone pushed the release button to early, wasn't this scheduled to be released on the 4th of July?",
-    "published_relative": "5 months ago",
-    "published_date": "2026-07-19",
-    "url": "https://www.youtube.com/post/UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
-    "likes": "8",
-    "comments": "2",
-    "images": [
-      "https://yt3.ggpht.com/Jca4NmdUzDyoemPRDXQXm-t5qasMawuSv4YcXIRuSk5eEBeSuoSr5QQs_mVu5FcJvuO0zIz9X1i01g=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-16T05:43:18.725825Z"
-  },
-  {
-    "id": "UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
-    "text": "✈️ Flight Deck Cheat Sheet: How to Bleed Off Energy on Descent\n\nEver find yourself screaming down the glidepath at 250 knots with idle thrust and speedbrakes deployed, wondering why the plane refuses to slow down? Energy management is one of the hardest skills to master in the sim—especially when simulator flight models and atmospheric drag get updated.\n\n📌 Key Takeaways:\n\nRule of 3 (Descent Planning): Multiply your altitude loss needed (in thousands of feet) by 3 to find your Top of Descent (TOD) distance in nautical miles. Add 5–10 NM extra purely for deceleration to 250 kts below 10,000 ft.\n\nLevel Off to Slow Down: If you are high and fast, do not try to descend and decelerate at the same time. Level off momentarily, trade altitude stability for airspeed decay, and configure flaps before pitching down again.\n\nDirty Before Steep: Extending the first stage of flaps or gear creates far more parasite drag at lower speeds than relying purely on speedbrakes at high IAS.\n\n📺 Watch the full breakdown on flight model drag changes and descent handling: https://youtu.be/Aav-AAqWFCA",
-    "published_relative": "1 month ago",
-    "published_date": "2026-11-16",
-    "url": "https://www.youtube.com/post/UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
-    "likes": "6",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/hqaWzTiaBmsThZEQu6JrlmKJ8_haNpY7K3eWIH1BSK8KOwAqL7BD61bwzqCM1jMCh5yt8StmTCrr=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-16T05:43:18.725770Z"
-  },
-  {
-    "id": "UgkxyqxF1qH8dUsnFFkDGje_0wY9E156J8ot",
-    "text": "✈️ Flight Deck Cheat Sheet: PFD Speed Trend Vectors\n\n​Ever find yourself constantly chasing target airspeed on short final during manual approaches? That magenta line extending from your speed bug on the Primary Flight Display (PFD) is your most powerful tool for smooth, proactive airspeed management.\n\n​📌 Key Takeaways:\n\n​The 6-Second Prediction: The length of the magenta vector line indicates where your airspeed will be in exactly 6 seconds if your current acceleration or deceleration rate remains constant.\n\n​Anticipate, Don't React: Instead of waiting for your airspeed to drop or overshoot, use the vector's growth to make small, proactive pitch and power adjustments before the speed deviation actually occurs.\n\n​Targeting V_{APP} on Final: To maintain a stabilized approach, aim to keep the tip of the trend vector resting directly on your target approach speed—eliminating wild throttle adjustments on short final.\n\n​📺 Watch the full breakdown in action: https://youtu.be/1srGO9HEXs8",
-    "published_relative": "4 months ago",
-    "published_date": "2026-08-18",
-    "url": "https://www.youtube.com/post/UgkxyqxF1qH8dUsnFFkDGje_0wY9E156J8ot",
-    "likes": "2",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/N7mJ1REB4XqQjEjMy784m4Yw-2RTLtKHy_kgf2ilEQIshtcYGghawFAE2GLHOUAbMIG1xMGmwglnyuw=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-16T05:43:18.725734Z"
   },
   {
     "id": "Ugkx6kF4vT0iFAqN76ti63dP1xtLPjSNI6Ta",
@@ -196,21 +239,6 @@
     "scraped_at": "2026-12-15T09:46:46.814788Z"
   },
   {
-    "id": "UgkxnUl7PCImi7MAIoFB8M1w_UXFIjI8ErxS",
-    "text": "✈️ Flight Deck Cheat Sheet: The 3:1 Rule for Top of Descent (TOD)\n\nStruggling to calculate your descent without an active VNAV profile? Whether you fly a steam-gauge Cessna, a modern turboprop, or an airliner, the classic 3:1 rule guarantees you never end up 5,000 ft too high on final.\n\n📌 Key Takeaways:\n\nThe Distance Formula (Altitude to Lose × 3): Drop the last three zeros of your altitude to lose, then multiply by 3. If you are cruising at FL240 and need to enter the pattern at 2,000 ft (22,000 ft to lose: 22 × 3), your Top of Descent is 66 nautical miles out.\n\nThe Descent Rate Formula (Groundspeed × 5): Take your current groundspeed and multiply by 5 (or divide by 2 and add a zero). At a 240-knot groundspeed, aim for roughly 1,200 fpm on the vertical speed indicator.\n\nThe Buffer Factor: Always add 5 to 10 nautical miles to your calculated TOD distance to comfortably decelerate and configure flaps/gear before reaching the initial approach fix.\n\n📺 Watch the full breakdown in action: https://youtu.be/MCbT-90kDl8",
-    "published_relative": "1 month ago",
-    "published_date": "2026-11-15",
-    "url": "https://www.youtube.com/post/UgkxnUl7PCImi7MAIoFB8M1w_UXFIjI8ErxS",
-    "likes": "9",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/UkM3TtSMEJ2r5u8SChSLqLWOSUxZUPjaLVqNou0xz_dhXho96gwwUePiB6peFSqqMuGaQDxXQkxo=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-15T09:46:46.814767Z"
-  },
-  {
     "id": "UgkxY651OLb96KWK9TDgIdyzRFq4G7705Imu",
     "text": "✈️ Staring up at 300 identical switches on an airliner overhead panel? Stop memorizing individual buttons!\n\nWhether you're stepping into the Fenix A320, PMDG 737, or any modern airliner in MSFS, real pilots don't flip through a 40-step checklist to find a fuel pump. They use the \"Dark Cockpit\" philosophy and a logical top-to-bottom \"Spine\" flow.\n\nHere is your quick-reference Overhead Panel SOP Cheat Sheet:\n🟢 The \"Dark Cockpit\" Rule: If a switch is unlit, it’s aligned, automatic, and happy. Leave it alone!\n🌈 Color Cadence: Dark (normal) | Blue (temporary/APU) | White (overridden/OFF) | Amber (caution) | Red (emergency).\n🧠 The Spine Layout: Fire/Hydraulics ➡️ Fuel ➡️ Electrical Heart ➡️ Air Conditioning/Bleeds ➡️ Lighting Brim.\n🚫 The Big Trap: Never touch red-guarded switches like the IDG Disconnect in flight—it’s physically irreversible!\n\n🎥 Watch the full breakdown and master your cold-and-dark power-up flow in under 2 minutes:\n👉 https://youtu.be/g5awgjo-KHQ\n\nWhich cockpit felt like an absolute maze the first time you sat in it: the classic toggle switchboard on the 737 or the push-button grid on the Airbus? Let me know below! 👇",
     "published_relative": "1 month ago",
@@ -239,21 +267,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-15T09:46:46.814707Z"
-  },
-  {
-    "id": "UgkxAdgnKiL2nvj8NU3ig4mjHMwArx-HoZB3",
-    "text": "✈️ Flight Deck Cheat Sheet: Decoding Wind & Altimeter Traps in METARs\n\nLooking at METAR KJFK 201851Z 31015G25KT 270V350 10SM BKN040 18/09 A2992? Misreading just one group can mean the difference between a butter landing and a runway excursion with a severe crosswind.\n\n📌 Key Takeaways:\n\nTrue vs. Magnetic Winds: METAR wind reports are referenced to True North (\"If you read it, it's True\"). When ATC gives you runway surface winds over the radio, they are referenced to Magnetic North (\"If you hear it, it's Magnetic\").\n\nVariable Wind Spreads (270V350): Don't just plan for the mean direction (310°). Watch the swing—your headwind can instantly turn into a strong gusting crosswind component right at flare height.\n\nAltimeter Settings (A2992 vs Q1013): In North America, pressure is given in inches of mercury (A2992 = 29.92 inHg). Overseas, it's given in Hectopascals/QNH (e.g., Q1013). Setting 29.92 when local QNH is 1002 hPa can put your indicated altitude hundreds of feet off from true terrain elevation!\n\n📺 Watch the full breakdown to avoid critical approach mistakes: https://youtu.be/Sb4PHX2yQ2Q",
-    "published_relative": "1 month ago",
-    "published_date": "2026-11-15",
-    "url": "https://www.youtube.com/post/UgkxAdgnKiL2nvj8NU3ig4mjHMwArx-HoZB3",
-    "likes": "7",
-    "comments": "2",
-    "images": [
-      "https://yt3.ggpht.com/RWzaWK85xc64rhUczE2ejQQQB8iFdQ30To1Z6eAhy6qeSAoF7T9p8M2qP0xA451EL9tDJRstdJrZxg=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-15T09:46:46.814626Z"
   },
   {
     "id": "UgkxFQqVaAqKk8gqbK8dWbUa8kgNhVaNfCek",
@@ -300,19 +313,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-14T07:29:55.274786Z"
-  },
-  {
-    "id": "UgkxqV-_pCecN9s5rYHKofrsxm7BeqdQ01bo",
-    "text": "A0423/26 - NOTICE TO ALL FLIGHT SIMULATORS / YOUTUBE SUBSCRIBERS\n\nQ) MSFS / QMSFS / AZ / SERIES / IV / / /\nA) YOUTUBE COMMUNITY TAB\nB) 2603191400\nC) 2603191700 EST\nE) FLIGHT UPDATE / DELAY NOTIFICATION:\n\nTHE LATEST EPISODE OF THE MSFS A-Z SERIES, \"THE ART OF TRIM,\" HAS BEEN TEMPORARILY GROUNDED DUE TO UNANTICIPATED AIRCRAFT MAINTENANCE.\n\nPRODUCTION CREWS ENCOUNTERED TECH ISSUES IN THE RENDERING BAY DURING FINAL INSPECTION OF THE DUAL LIVE-DEMONSTRATION SEGMENTS (CESSNA 172 GA PITCH-HOLD-TRIM AND ADVANCED AIRSPEED CONFIGURATIONS). TO ENSURE FULL COMPLIANCE WITH HIGH-QUALITY BROADCAST STANDARDS, THE VIDEO RELEASE IS DELAYED BY A FEW HOURS.\n\n- EXPECTED SECTIONS INBOUND:\n- THE HOOK & HANDS-OFF FLIGHT\n- CORE AERODYNAMICS (ELEVATOR VS. TRIM TAB)\n- THE GOLDEN RULE (PITCH, HOLD, TRIM)\n- DEMO: GA DEPARTURE\n- ADVANCED AIRSPEED & CONFIGURATION BALLOONING\n- DEMO: FLAP DEPLOYMENT & GLIDESLOPE MANAGEMENT\n- COMMERCIAL AIRLINER SYSTEMS (BOEING MANUAL VS. AIRBUS FBW)\n\nREVISED ESTIMATED TIME OF DEPARTURE (ETD) IS DELAYED BY APPROX 2-3 HOURS. WE APOLOGIZE FOR THE INCONVENIENCE TO YOUR FLIGHT PLANNING.\n\nPREPARE YOUR REFRESHMENTS, DECIDE IF YOU ARE TEAM BOEING OR TEAM AIRBUS IN THE COMMENTS UPON ARRIVAL, AND STAND BY FOR TAXI.\n\nF) SURFACE\nG) FLIGHT LEVEL HIGH",
-    "published_relative": "6 months ago",
-    "published_date": "2026-06-17",
-    "url": "https://www.youtube.com/post/UgkxqV-_pCecN9s5rYHKofrsxm7BeqdQ01bo",
-    "likes": "3",
-    "comments": "0",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-14T07:29:55.274767Z"
   },
   {
     "id": "UgkxsDDGY3wiVy2G81vVXm53W0g0XQZsCi0n",
