@@ -1,0 +1,28 @@
+{
+  "videoId": "yFFBZrFhAd0",
+  "title": "FSLTL's new installer saves 50+ GB in MSFS",
+  "description": "FSLTL just left the FlyByWire installer for its own standalone tool (v1.0.1)—and it can save you 50+ GB in MSFS 2024 and MSFS 2020.\n\nFSLTL has officially released a dedicated standalone installer to replace the old FlyByWire setup workflow, keeping full support for Navigraph, Flightradar24, and flyrealtraffic.com integrations. In this walkthrough, I show you how to download the EXE or ZIP package, run through the new AppData Local installation, and navigate the updated interface for both first-time users and existing FlyByWire migrations. You'll also see how the traffic injector and base models package (currently over 2,800 liveries across 67 supported aircraft models, taking about 43 GB) are detected and updated automatically. Best of all, this update introduces two major disk-space savers: creating a symbolic link inside your MSFS 2020 Community folder to reuse your MSFS 2024 installation (saving roughly 52 GB), and toggling off the optional 9.1 GB VATSIM virtual airline liveries add-on if you don't fly on VATSIM.\n\n⏱️ Timestamps\n00:00 - What FSLTL does and the big installer change\n00:36 - How to download and launch the new FSLTL installer\n01:08 - New user vs. existing FlyByWire user interface\n01:40 - Base models (43 GB) and optional VATSIM add-on (9.1 GB)\n01:59 - Migrating and updating from the FlyByWire installer\n02:58 - Switching between MSFS 2024 and MSFS 2020 in settings\n03:39 - How to save ~52 GB with symbolic links\n04:13 - How to save 9 GB by removing VATSIM liveries\n04:36 - Final thoughts on FSLTL installer v1.0.1\n\n🔗 Connect with the channel\n- Subscribe for weekly MSFS 2024 Marketplace updates: https://bit.ly/4ev0A35\n- Join our Discord / Community: https://discord.gg/J3tZyhceUM",
+  "thumbnail": "https://i.ytimg.com/vi/yFFBZrFhAd0/sddefault.jpg",
+  "thumbnailMedium": "https://i.ytimg.com/vi/yFFBZrFhAd0/mqdefault.jpg",
+  "publishedAt": "2026-12-17T14:00:12.000Z",
+  "duration": 296,
+  "viewCount": 68,
+  "tags": [
+    "FSLTL",
+    "FSLTL standalone installer",
+    "FSLTL installer v1.0.1",
+    "FSLTL MSFS 2024",
+    "FSLTL MSFS 2020",
+    "FSLTL FlyByWire installer",
+    "MSFS 2024 live traffic",
+    "MSFS 2020 live traffic",
+    "FSLTL symbolic link",
+    "save disk space MSFS",
+    "FSLTL VATSIM liveries",
+    "FSLTL base models",
+    "FSLTL traffic injector",
+    "Microsoft Flight Simulator 2024",
+    "High in the Flightsim Sky"
+  ],
+  "featured": false
+}
