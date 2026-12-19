@@ -11,12 +11,12 @@ import os
 import sys
 import argparse
 from datetime import datetime, timezone, timedelta
-from typing import Optional
+from typing import Iterator, Optional
 from urllib.parse import urljoin, urlsplit
 
 
 # CONFIGURATION (can be overridden via command line or environment variables)
-DEFAULT_CHANNEL_URL = "https://www.youtube.com/@Highintheflightsimsky/community"
+DEFAULT_CHANNEL_URL = "https://www.youtube.com/@Highintheflightsimsky/posts"
 OUTPUT_DIR = "data"
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "posts.json")
 POSTS_MD_DIR = os.path.join("src", "content", "posts")
@@ -133,6 +133,22 @@ def extract_ytInitialData(html: str) -> Optional[dict]:
     return None
 
 
+def iter_post_renderers(node: dict | list) -> Iterator[dict]:
+    """Find posts inside both section-list and rich-grid tab layouts."""
+    if isinstance(node, dict):
+        renderer = node.get('backstagePostRenderer')
+        if isinstance(renderer, dict):
+            yield renderer
+            return
+        for value in node.values():
+            if isinstance(value, (dict, list)):
+                yield from iter_post_renderers(value)
+    elif isinstance(node, list):
+        for value in node:
+            if isinstance(value, (dict, list)):
+                yield from iter_post_renderers(value)
+
+
 def find_community_tab(data: dict) -> Optional[dict]:
     """Navigate the YouTube JSON structure to find the community tab content."""
     try:
@@ -142,27 +158,25 @@ def find_community_tab(data: dict) -> Optional[dict]:
             tab_renderer = tab.get('tabRenderer', {})
             
             # Check by tab title
-            if tab_renderer.get('title', '').lower() == 'community':
+            if tab_renderer.get('title', '').lower() in {'community', 'posts'}:
                 return tab_renderer
-            
-            # Check by endpoint params
+
+            tab_url = tab_renderer.get('endpoint', {}).get('commandMetadata', {}).get(
+                'webCommandMetadata', {}
+            ).get('url', '')
+            if urlsplit(tab_url).path.rstrip('/').endswith(('/community', '/posts')):
+                return tab_renderer
+
+            # Retain support for legacy endpoint params.
             endpoint = tab_renderer.get('endpoint', {}).get('browseEndpoint', {})
             params = endpoint.get('params', '')
             if 'community' in params.lower():
                 return tab_renderer
             
-            # When navigating directly to /community, the selected tab has content but no title
-            # Check if this tab is selected and has the expected community content structure
+            # Selected tabs may omit their title and endpoint.
             if tab_renderer.get('selected', False) and 'content' in tab_renderer:
-                content = tab_renderer['content']
-                if 'sectionListRenderer' in content:
-                    # Verify it contains post-like content
-                    sections = content['sectionListRenderer'].get('contents', [])
-                    for section in sections:
-                        items = section.get('itemSectionRenderer', {}).get('contents', [])
-                        for item in items:
-                            if 'backstagePostThreadRenderer' in item:
-                                return tab_renderer
+                if next(iter_post_renderers(tab_renderer['content']), None) is not None:
+                    return tab_renderer
                 
     except (KeyError, TypeError):
         pass
@@ -175,20 +189,11 @@ def extract_posts(community_tab: dict) -> list:
     posts = []
     
     try:
-        sections = community_tab['content']['sectionListRenderer']['contents']
-        
-        for section in sections:
-            items = section.get('itemSectionRenderer', {}).get('contents', [])
-            
-            for item in items:
-                post_thread = item.get('backstagePostThreadRenderer', {})
-                post_renderer = post_thread.get('post', {}).get('backstagePostRenderer', {})
-                
-                if post_renderer:
-                    post = extract_post_data(post_renderer)
-                    # Exclude posts that contain polls
-                    if post and post.get('poll') is None:
-                        posts.append(post)
+        for post_renderer in iter_post_renderers(community_tab['content']):
+            post = extract_post_data(post_renderer)
+            # Exclude posts that contain polls
+            if post and post.get('poll') is None:
+                posts.append(post)
                         
     except (KeyError, TypeError) as e:
         print(f"Warning: Error parsing posts structure: {e}")
@@ -287,9 +292,12 @@ def scrape_community(channel_url: Optional[str] = None) -> list:
     """
     url = validate_channel_url(channel_url or get_channel_url())
     
-    # Ensure URL ends with /community
-    if not url.endswith('/community'):
-        url = url.rstrip('/') + '/community'
+    # YouTube renamed the Community tab to Posts. Accept legacy input URLs.
+    parsed = urlsplit(url)
+    path = parsed.path.rstrip('/')
+    if path.endswith(('/community', '/posts')):
+        path = path.rsplit('/', 1)[0]
+    url = parsed._replace(path=path + '/posts').geturl()
     
     print(f"Scraping: {url}")
     
