@@ -1,5 +1,164 @@
 [
   {
+    "id": "UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
+    "text": "✈️ Flight Deck Cheat Sheet: How to Bleed Off Energy on Descent\n\nEver find yourself screaming down the glidepath at 250 knots with idle thrust and speedbrakes deployed, wondering why the plane refuses to slow down? Energy management is one of the hardest skills to master in the sim—especially when simulator flight models and atmospheric drag get updated.\n\n📌 Key Takeaways:\n\nRule of 3 (Descent Planning): Multiply your altitude loss needed (in thousands of feet) by 3 to find your Top of Descent (TOD) distance in nautical miles. Add 5–10 NM extra purely for deceleration to 250 kts below 10,000 ft.\n\nLevel Off to Slow Down: If you are high and fast, do not try to descend and decelerate at the same time. Level off momentarily, trade altitude stability for airspeed decay, and configure flaps before pitching down again.\n\nDirty Before Steep: Extending the first stage of flaps or gear creates far more parasite drag at lower speeds than relying purely on speedbrakes at high IAS.\n\n📺 Watch the full breakdown on flight model drag changes and descent handling: https://youtu.be/Aav-AAqWFCA",
+    "published_relative": "1 month ago",
+    "published_date": "2026-11-21",
+    "url": "https://www.youtube.com/post/UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
+    "likes": "6",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/hqaWzTiaBmsThZEQu6JrlmKJ8_haNpY7K3eWIH1BSK8KOwAqL7BD61bwzqCM1jMCh5yt8StmTCrr=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977590Z"
+  },
+  {
+    "id": "UgkxguKtGtNz0jn5RUn4njdw2rEu4PnPonUm",
+    "text": "!NOTAM A0824/26 NOTAMN\n\nQ) EHAA/QNVAS/IV/BO/AE/000/999/5218N00446E025\nA) HIGH IN THE FLIGHTSIM SKY\nB) WEF COMING MONDAY 0001 UTC\nC) PERM\nE) AERODROME AND CHANNEL VISUAL IDENTIFICATION SYSTEM UPGRADED.\n\nNEW PRIMARY INSIGNIA (WINGED LOGO) AND COCKPIT PROFILE BANNER COMMISSIONED.\n\nPURPOSE: STREAMLINED FLIGHT SIM BRIEFINGS, CONTROLLER PROFILES, AND PRACTICAL GUIDES.\n\nALL FLIGHT SIMULATION OPERATIONS AND SCHEDULED BROADCASTS REMAIN FULLY OPERATIONAL.\n\nPILOTS ARE REQUESTED TO INSPECT ATTACHED VISUAL AID AND REPORT READOUT IN COMMENTS.",
+    "published_relative": "4 months ago",
+    "published_date": "2026-08-23",
+    "url": "https://www.youtube.com/post/UgkxguKtGtNz0jn5RUn4njdw2rEu4PnPonUm",
+    "likes": "0",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/pn-jkWNXPhaW8_lLFrhVkNIJElaPWXnLSZNm2F0dtPd2giGCQC2_X-2dhPiKAvyU5LsrTZfpu9hCWw=s1280",
+      "https://yt3.ggpht.com/P1QrB0q4PGjU795BNxnTjJX_G-d_BD5Ii75bb8krxwhH3__cwhRmMZI2rKMNsEKCtqLKT-l1_5FoJg=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977580Z"
+  },
+  {
+    "id": "UgkxnNNZFBXx1TLWzJCby831JbaRNsLwFsiz",
+    "text": "🛫 Simmer's Quick Check: You are on final approach in a strong left crosswind (270 degrees at 18 knots onto Runway 36). You are flying the Wing-Low (Sideslip) method into the flare.Which primary flight control inputs must you apply simultaneously to maintain runway centerline and track alignment?\n\n📺 Master the Flight Deck:Tired of sideloading your gear or veering into the grass during stormy landings? \n\nMaster the art of the crab-to-de-crab and sideslip techniques in our deep-dive crosswind tutorial!Watch the full guide here: [https://youtu.be/hzyEc7Xqwok",
+    "published_relative": "3 months ago",
+    "published_date": "2026-09-22",
+    "url": "https://www.youtube.com/post/UgkxnNNZFBXx1TLWzJCby831JbaRNsLwFsiz",
+    "likes": "5",
+    "comments": "2",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977566Z"
+  },
+  {
+    "id": "UgkxWi4WrmbDMd6q7POyIxII1Ieq1mnH63Dk",
+    "text": "🛫 Simmer's Quick Check: You are being vectored for an ILS approach on a 45° intercept angle at 3,000 ft. Your PFD shows the localizer needle starting to move inward, but the glideslope diamond is still pinned above center. Which autopilot mode sequence ensures a smooth, non-overshooting capture?\n\n📺 Master the Flight Deck:\nArming approach mode too early—or at an excessive intercept angle—can cause your flight director to violently S-turn or dive prematurely. Discover the standard airline-proven arming workflow in our glass cockpit deep dive.\nWatch the full guide here: https://youtu.be/Pj0q7eNcsdE",
+    "published_relative": "2 months ago",
+    "published_date": "2026-10-22",
+    "url": "https://www.youtube.com/post/UgkxWi4WrmbDMd6q7POyIxII1Ieq1mnH63Dk",
+    "likes": "3",
+    "comments": "2",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977514Z"
+  },
+  {
+    "id": "UgkxFQqVaAqKk8gqbK8dWbUa8kgNhVaNfCek",
+    "text": "Tomorrow at 17:00 CET: X is for... CROSSWIND! 💨✈️\n\nHey everyone! The MSFS A-Z series rolls on, and tomorrow we are tackling the one letter combination that every pilot deeply respects—and loves to conquer. If you’ve ever had a sudden gust violently shove you off the centerline on short final, this next episode is for you.\n\nWe are breaking down exactly how wind drift forces your plane off course and walking through live demonstrations of the two classic techniques used to pull off a safe, stable landing every single time:\n👉 The Crab Method (Letting the plane fly sideways—essential for heavy airliners)\n👉 The Wing-Low / Side Slip Method (Advanced stick-and-rudder work to save your landing gear)\n\nWe’ll also look at why the flying doesn't stop just because your tires hit the tarmac, covering critical ground rollout and taxiing control inputs.\n\n🔔 Set your reminders: The video drops tomorrow at 17:00 CET. Come hang out in the live chat during the premiere!\n\n👇 While you wait, let me know in the comments: What’s the highest crosswind component you’ve successfully landed in without wrecking your virtual landing gear? Let's see who holds the community record!\n\nFly safe, and see you tomorrow! 🧭",
+    "published_relative": "6 months ago",
+    "published_date": "2026-06-24",
+    "url": "https://www.youtube.com/post/UgkxFQqVaAqKk8gqbK8dWbUa8kgNhVaNfCek",
+    "likes": "5",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/-BERapUKAgE0tAR5xvE1DJn7FDJ2J-2BCoKd0ffXoOOla7VpNvnoxxidITJOLBfzQZJqA8BnF_IYRGM=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977493Z"
+  },
+  {
+    "id": "UgkxH9LwjRvVuVrTchg04Qgiy9SKYONtqoX0",
+    "text": "",
+    "published_relative": "2 months ago",
+    "published_date": "2026-10-22",
+    "url": "https://www.youtube.com/post/UgkxH9LwjRvVuVrTchg04Qgiy9SKYONtqoX0",
+    "likes": "3",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/FmxSgnymhnCYc9tGG98EfbLs_lh2MLDTmHRYLiPfvhF2dJyKO0HGM2xp4xhKccPsIoiG_G3vwmGT=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977479Z"
+  },
+  {
+    "id": "UgkxQ1Vl0oNoEwWlAQa_ZiPlh3L62jvxKCKT",
+    "text": "🛫 Simmer's Quick Check: You are climbing out of a busy airport and just passed the local Transition Altitude (TA). Your altimeter is currently set to the local QNH given by ATIS.\n\n​To ensure vertical separation from other aircraft operating at higher flight levels, what is your next immediate action on the barometric altimeter?\n\n​📺 Master the Flight Deck:\n\nEver wondered why flying on local QNH at high altitudes can lead to dangerous altimeter errors or airspace busts?\n\nWatch the full guide here: https://youtu.be/6nKqRSDbzyE",
+    "published_relative": "4 months ago",
+    "published_date": "2026-08-23",
+    "url": "https://www.youtube.com/post/UgkxQ1Vl0oNoEwWlAQa_ZiPlh3L62jvxKCKT",
+    "likes": "8",
+    "comments": "0",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977460Z"
+  },
+  {
+    "id": "UgkxY651OLb96KWK9TDgIdyzRFq4G7705Imu",
+    "text": "✈️ Staring up at 300 identical switches on an airliner overhead panel? Stop memorizing individual buttons!\n\nWhether you're stepping into the Fenix A320, PMDG 737, or any modern airliner in MSFS, real pilots don't flip through a 40-step checklist to find a fuel pump. They use the \"Dark Cockpit\" philosophy and a logical top-to-bottom \"Spine\" flow.\n\nHere is your quick-reference Overhead Panel SOP Cheat Sheet:\n🟢 The \"Dark Cockpit\" Rule: If a switch is unlit, it’s aligned, automatic, and happy. Leave it alone!\n🌈 Color Cadence: Dark (normal) | Blue (temporary/APU) | White (overridden/OFF) | Amber (caution) | Red (emergency).\n🧠 The Spine Layout: Fire/Hydraulics ➡️ Fuel ➡️ Electrical Heart ➡️ Air Conditioning/Bleeds ➡️ Lighting Brim.\n🚫 The Big Trap: Never touch red-guarded switches like the IDG Disconnect in flight—it’s physically irreversible!\n\n🎥 Watch the full breakdown and master your cold-and-dark power-up flow in under 2 minutes:\n👉 https://youtu.be/g5awgjo-KHQ\n\nWhich cockpit felt like an absolute maze the first time you sat in it: the classic toggle switchboard on the 737 or the push-button grid on the Airbus? Let me know below! 👇",
+    "published_relative": "2 months ago",
+    "published_date": "2026-10-22",
+    "url": "https://www.youtube.com/post/UgkxY651OLb96KWK9TDgIdyzRFq4G7705Imu",
+    "likes": "4",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/uxom3jaCLN7NAtTZ6u6VpMOSsI8ZKXJKNl9-HCTtvkXAg4jbetronBLmZwzDMIOld-KNVyAIvpR3=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977448Z"
+  },
+  {
+    "id": "UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
+    "text": "You are planning an IFR flight into your destination airport and spot this line in the briefing package:Q) ... /QMRLC/ ... A) EGLL ... E) RWY 09R/27L CLSD DUE WIP\n\nWhat does this NOTAM mean for your arrival planning?\n\n📺 Master the Flight Deck:\nDon't let cryptic abbreviations ruin a 2-hour flight. Decode runway closures, taxiway outages, and unserviceable NAVAIDs before you push back.\nWatch the full 30-second decode guide here: https://youtu.be/gOFnS4pz0ww",
+    "published_relative": "1 month ago",
+    "published_date": "2026-11-21",
+    "url": "https://www.youtube.com/post/UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
+    "likes": "0",
+    "comments": "0",
+    "images": null,
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977433Z"
+  },
+  {
+    "id": "UgkxTNz19tJEt-gjx7rb4fAQK5lkBABJLJLC",
+    "text": "🚨 TONIGHT: Testing MSFS City Update 15 & the Piper M600!\n\nThe pilot is \"incapacitated\" but the aircraft has everything under control! 🛩️🤖\n\nTake a close look at the cockpit screenshot below—we’ve officially triggered the HALO Emergency Autoland system on the brand-new Expert Series Piper M600 by FSReborn! All three screens are locked in, the system says “EMERGENCY AUTOLAND ACTIVE - No Action Required,” and we are currently enroute to Chicago/Rockford Intl for an entirely automated, hands-free landing.\n\nWill it actually bring us down safely, or are we about to test the structural integrity of the Midwest photogrammetry? Let's find out together!\n\nBeyond pushing this advanced Garmin G3000 avionics suite to its absolute limits, we are flying deep into the American Heartland to review the massive new City Update 15. We'll be checking out the high-fidelity TIN upgrades for:\n\n- Chicago (including a nostalgic trip to the legendary Meigs Field!)\n- Minneapolis-St. Paul\n- Milwaukee\n\n🕒 Livestream Schedule\nTime: 19:30 CET (Europe Time)\n\nWhere: Right here on the channel!\n\nDrop a comment below: Have you picked up the Piper M600 yet, or are you waiting to see the final verdict tonight?\n\nSet your alarms, grab a drink, and I'll see you live in the flight deck at 19:30! ✈️👇\n\n#MSFS #CityUpdate15 #PiperM600 #FlightSimulator #Livestream",
+    "published_relative": "6 months ago",
+    "published_date": "2026-06-24",
+    "url": "https://www.youtube.com/post/UgkxTNz19tJEt-gjx7rb4fAQK5lkBABJLJLC",
+    "likes": "3",
+    "comments": "0",
+    "images": [
+      "https://yt3.ggpht.com/ApmN2j0KcJPFRx6oHYbeVO9QLJn4vwSqdd3BC4HRP0GQ8Zxyv8U1bT4z4Z33r8pNZzUbFYSaLA3xlro=s1280",
+      "https://yt3.ggpht.com/3OJ4c8ETesBtCHDAiTrTTWVZMbIYoP1LXH0S0f64wuNsUgwvyPwFGjgv1Ys6uCKbMP35wJHCg8SU-w=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977420Z"
+  },
+  {
+    "id": "UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
+    "text": "World Update 22: United States National Parks available!\nLooks like someone pushed the release button to early, wasn't this scheduled to be released on the 4th of July?",
+    "published_relative": "5 months ago",
+    "published_date": "2026-07-24",
+    "url": "https://www.youtube.com/post/UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
+    "likes": "8",
+    "comments": "2",
+    "images": [
+      "https://yt3.ggpht.com/Jca4NmdUzDyoemPRDXQXm-t5qasMawuSv4YcXIRuSk5eEBeSuoSr5QQs_mVu5FcJvuO0zIz9X1i01g=s1280"
+    ],
+    "video_id": null,
+    "poll": null,
+    "scraped_at": "2026-12-21T04:45:56.977384Z"
+  },
+  {
     "id": "UgkxjdL_Be56SGPfhYH8QyuVfe1DR_1qNDFj",
     "text": "🚀 Switching to VR in MSFS: The 7-Day Challenge! 🥽✈️\nEver wondered if Virtual Reality can truly replace your monitors for flight simulation? I’m putting it to the ultimate test with the Pimax Crystal Light over a 7-day challenge—testing setup, performance, aircraft demos, and real flight deck experience in MSFS 2024!\nHere’s where we are in the series so far:\n\n▶️ Part 1: Setup & First Flight (First 48 Hours)\nIf you missed it, check out my initial hands-on setup, first impressions, and whether the Crystal Light can stand up against traditional displays:\n👉 https://youtu.be/_VxcD0S0YXI\n🔥 Part 2: VR Hacks & Overcoming Challenges (96 Hours In) — Releasing Later Today! (21:00 CET)\nVR isn’t always smooth sailing out of the box. In today’s episode, I cover the main challenges I hit, how I fixed them, and the essential tweaks that saved my flight deck:\n👉 https://youtu.be/o2jQ7OgkG9E\n\nDrop a comment on the videos and let me know your thoughts, are you flying in VR yet, or are you holding out for monitors? Clear skies! 🌤️",
     "published_relative": "4 months ago",
@@ -13,21 +172,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-20T21:16:15.887622Z"
-  },
-  {
-    "id": "UgkxY651OLb96KWK9TDgIdyzRFq4G7705Imu",
-    "text": "✈️ Staring up at 300 identical switches on an airliner overhead panel? Stop memorizing individual buttons!\n\nWhether you're stepping into the Fenix A320, PMDG 737, or any modern airliner in MSFS, real pilots don't flip through a 40-step checklist to find a fuel pump. They use the \"Dark Cockpit\" philosophy and a logical top-to-bottom \"Spine\" flow.\n\nHere is your quick-reference Overhead Panel SOP Cheat Sheet:\n🟢 The \"Dark Cockpit\" Rule: If a switch is unlit, it’s aligned, automatic, and happy. Leave it alone!\n🌈 Color Cadence: Dark (normal) | Blue (temporary/APU) | White (overridden/OFF) | Amber (caution) | Red (emergency).\n🧠 The Spine Layout: Fire/Hydraulics ➡️ Fuel ➡️ Electrical Heart ➡️ Air Conditioning/Bleeds ➡️ Lighting Brim.\n🚫 The Big Trap: Never touch red-guarded switches like the IDG Disconnect in flight—it’s physically irreversible!\n\n🎥 Watch the full breakdown and master your cold-and-dark power-up flow in under 2 minutes:\n👉 https://youtu.be/g5awgjo-KHQ\n\nWhich cockpit felt like an absolute maze the first time you sat in it: the classic toggle switchboard on the 737 or the push-button grid on the Airbus? Let me know below! 👇",
-    "published_relative": "2 months ago",
-    "published_date": "2026-10-21",
-    "url": "https://www.youtube.com/post/UgkxY651OLb96KWK9TDgIdyzRFq4G7705Imu",
-    "likes": "4",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/uxom3jaCLN7NAtTZ6u6VpMOSsI8ZKXJKNl9-HCTtvkXAg4jbetronBLmZwzDMIOld-KNVyAIvpR3=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-20T21:16:15.887610Z"
   },
   {
     "id": "UgkxAdgnKiL2nvj8NU3ig4mjHMwArx-HoZB3",
@@ -120,21 +264,6 @@
     "scraped_at": "2026-12-20T21:16:15.887460Z"
   },
   {
-    "id": "UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
-    "text": "World Update 22: United States National Parks available!\nLooks like someone pushed the release button to early, wasn't this scheduled to be released on the 4th of July?",
-    "published_relative": "5 months ago",
-    "published_date": "2026-07-23",
-    "url": "https://www.youtube.com/post/UgkxvvkN5jAJsxfFesDjAEN0bqtf2r8xD7Wd",
-    "likes": "8",
-    "comments": "2",
-    "images": [
-      "https://yt3.ggpht.com/Jca4NmdUzDyoemPRDXQXm-t5qasMawuSv4YcXIRuSk5eEBeSuoSr5QQs_mVu5FcJvuO0zIz9X1i01g=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-20T21:16:15.887445Z"
-  },
-  {
     "id": "UgkxOrZ8dt-pxQ0pxqRQ-llpUBPkSXZ-ePQV",
     "text": "🏁 Launch Day Live Stream: October 13th at 20:00 CET!\n\nThe National Championship Air Races expansion officially drops for MSFS 2024 next Tuesday, and we are jumping straight into the cockpit live on release night.\n\nWe’ll be running the new courses at full throttle—testing the updated flight physics, pushing edge-of-stall pylon turns, and seeing how the high-speed aerodynamics feel when the pressure is on.\n\n🔴 Date: Tuesday, October 13\n\n⏰ Time: 20:00 CET (19:00 UTC / 2:00 PM EDT)\n\n✈️ Focus: Flight dynamics, multi-class heats, and real-time handling\n\nSet a reminder, drop in the chat, and let’s see if this expansion delivers the real deal or arcade fluff. See you on the starting grid!",
     "published_relative": "2 months ago",
@@ -191,19 +320,6 @@
     "scraped_at": "2026-12-20T11:49:24.501961Z"
   },
   {
-    "id": "UgkxWi4WrmbDMd6q7POyIxII1Ieq1mnH63Dk",
-    "text": "🛫 Simmer's Quick Check: You are being vectored for an ILS approach on a 45° intercept angle at 3,000 ft. Your PFD shows the localizer needle starting to move inward, but the glideslope diamond is still pinned above center. Which autopilot mode sequence ensures a smooth, non-overshooting capture?\n\n📺 Master the Flight Deck:\nArming approach mode too early—or at an excessive intercept angle—can cause your flight director to violently S-turn or dive prematurely. Discover the standard airline-proven arming workflow in our glass cockpit deep dive.\nWatch the full guide here: https://youtu.be/Pj0q7eNcsdE",
-    "published_relative": "2 months ago",
-    "published_date": "2026-10-21",
-    "url": "https://www.youtube.com/post/UgkxWi4WrmbDMd6q7POyIxII1Ieq1mnH63Dk",
-    "likes": "3",
-    "comments": "2",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-20T11:49:24.501940Z"
-  },
-  {
     "id": "Ugkxq2_9srlQSH8dNVnrF4O0bU5wOFlxwylW",
     "text": "✈️ Flight Deck Cheat Sheet: Mastering the Roswell Pylon Apex\n\nPulling maximum Gs around the pylons in MSFS 2024 will cost you the race if you don't manage your aircraft's energy line. Bleeding airspeed or overboosting cylinder temperatures into Turn 1 is the easiest way to end up at the back of the pack.\n\n📌 Key Takeaways:\n\nThe Late Apex Line: Roll into a 65–70° bank early and apex late on Pylon 2 to carry maximum kinetic energy onto the long desert straightaway.\n\nBuffet & G-Load Awareness: Ease off abrupt stick pull when you hear wing buffet—exceeding critical angle of attack bleeds up to 50 knots instantly.\n\nThermal Management: Keep manifold pressure off the absolute stop during level runs to give cylinder heads room to cool before the next high-G climb.\n\n📺 Watch our 5-class breakdown and get circuit ready: https://youtube.com/shorts/iJvQpfdaNX...",
     "published_relative": "2 months ago",
@@ -217,21 +333,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-20T11:49:24.501907Z"
-  },
-  {
-    "id": "UgkxH9LwjRvVuVrTchg04Qgiy9SKYONtqoX0",
-    "text": "",
-    "published_relative": "2 months ago",
-    "published_date": "2026-10-21",
-    "url": "https://www.youtube.com/post/UgkxH9LwjRvVuVrTchg04Qgiy9SKYONtqoX0",
-    "likes": "3",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/FmxSgnymhnCYc9tGG98EfbLs_lh2MLDTmHRYLiPfvhF2dJyKO0HGM2xp4xhKccPsIoiG_G3vwmGT=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-20T11:49:24.501868Z"
   },
   {
     "id": "UgkxnUl7PCImi7MAIoFB8M1w_UXFIjI8ErxS",
@@ -277,65 +378,6 @@
     "scraped_at": "2026-12-20T11:49:24.501817Z"
   },
   {
-    "id": "UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
-    "text": "✈️ Flight Deck Cheat Sheet: How to Bleed Off Energy on Descent\n\nEver find yourself screaming down the glidepath at 250 knots with idle thrust and speedbrakes deployed, wondering why the plane refuses to slow down? Energy management is one of the hardest skills to master in the sim—especially when simulator flight models and atmospheric drag get updated.\n\n📌 Key Takeaways:\n\nRule of 3 (Descent Planning): Multiply your altitude loss needed (in thousands of feet) by 3 to find your Top of Descent (TOD) distance in nautical miles. Add 5–10 NM extra purely for deceleration to 250 kts below 10,000 ft.\n\nLevel Off to Slow Down: If you are high and fast, do not try to descend and decelerate at the same time. Level off momentarily, trade altitude stability for airspeed decay, and configure flaps before pitching down again.\n\nDirty Before Steep: Extending the first stage of flaps or gear creates far more parasite drag at lower speeds than relying purely on speedbrakes at high IAS.\n\n📺 Watch the full breakdown on flight model drag changes and descent handling: https://youtu.be/Aav-AAqWFCA",
-    "published_relative": "1 month ago",
-    "published_date": "2026-11-20",
-    "url": "https://www.youtube.com/post/UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
-    "likes": "6",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/hqaWzTiaBmsThZEQu6JrlmKJ8_haNpY7K3eWIH1BSK8KOwAqL7BD61bwzqCM1jMCh5yt8StmTCrr=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-20T11:49:24.501802Z"
-  },
-  {
-    "id": "UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
-    "text": "You are planning an IFR flight into your destination airport and spot this line in the briefing package:Q) ... /QMRLC/ ... A) EGLL ... E) RWY 09R/27L CLSD DUE WIP\n\nWhat does this NOTAM mean for your arrival planning?\n\n📺 Master the Flight Deck:\nDon't let cryptic abbreviations ruin a 2-hour flight. Decode runway closures, taxiway outages, and unserviceable NAVAIDs before you push back.\nWatch the full 30-second decode guide here: https://youtu.be/gOFnS4pz0ww",
-    "published_relative": "1 month ago",
-    "published_date": "2026-11-20",
-    "url": "https://www.youtube.com/post/UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
-    "likes": "0",
-    "comments": "0",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-20T11:49:24.501787Z"
-  },
-  {
-    "id": "UgkxguKtGtNz0jn5RUn4njdw2rEu4PnPonUm",
-    "text": "!NOTAM A0824/26 NOTAMN\n\nQ) EHAA/QNVAS/IV/BO/AE/000/999/5218N00446E025\nA) HIGH IN THE FLIGHTSIM SKY\nB) WEF COMING MONDAY 0001 UTC\nC) PERM\nE) AERODROME AND CHANNEL VISUAL IDENTIFICATION SYSTEM UPGRADED.\n\nNEW PRIMARY INSIGNIA (WINGED LOGO) AND COCKPIT PROFILE BANNER COMMISSIONED.\n\nPURPOSE: STREAMLINED FLIGHT SIM BRIEFINGS, CONTROLLER PROFILES, AND PRACTICAL GUIDES.\n\nALL FLIGHT SIMULATION OPERATIONS AND SCHEDULED BROADCASTS REMAIN FULLY OPERATIONAL.\n\nPILOTS ARE REQUESTED TO INSPECT ATTACHED VISUAL AID AND REPORT READOUT IN COMMENTS.",
-    "published_relative": "4 months ago",
-    "published_date": "2026-08-21",
-    "url": "https://www.youtube.com/post/UgkxguKtGtNz0jn5RUn4njdw2rEu4PnPonUm",
-    "likes": "0",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/pn-jkWNXPhaW8_lLFrhVkNIJElaPWXnLSZNm2F0dtPd2giGCQC2_X-2dhPiKAvyU5LsrTZfpu9hCWw=s1280",
-      "https://yt3.ggpht.com/P1QrB0q4PGjU795BNxnTjJX_G-d_BD5Ii75bb8krxwhH3__cwhRmMZI2rKMNsEKCtqLKT-l1_5FoJg=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-19T04:30:33.421340Z"
-  },
-  {
-    "id": "UgkxFQqVaAqKk8gqbK8dWbUa8kgNhVaNfCek",
-    "text": "Tomorrow at 17:00 CET: X is for... CROSSWIND! 💨✈️\n\nHey everyone! The MSFS A-Z series rolls on, and tomorrow we are tackling the one letter combination that every pilot deeply respects—and loves to conquer. If you’ve ever had a sudden gust violently shove you off the centerline on short final, this next episode is for you.\n\nWe are breaking down exactly how wind drift forces your plane off course and walking through live demonstrations of the two classic techniques used to pull off a safe, stable landing every single time:\n👉 The Crab Method (Letting the plane fly sideways—essential for heavy airliners)\n👉 The Wing-Low / Side Slip Method (Advanced stick-and-rudder work to save your landing gear)\n\nWe’ll also look at why the flying doesn't stop just because your tires hit the tarmac, covering critical ground rollout and taxiing control inputs.\n\n🔔 Set your reminders: The video drops tomorrow at 17:00 CET. Come hang out in the live chat during the premiere!\n\n👇 While you wait, let me know in the comments: What’s the highest crosswind component you’ve successfully landed in without wrecking your virtual landing gear? Let's see who holds the community record!\n\nFly safe, and see you tomorrow! 🧭",
-    "published_relative": "6 months ago",
-    "published_date": "2026-06-20",
-    "url": "https://www.youtube.com/post/UgkxFQqVaAqKk8gqbK8dWbUa8kgNhVaNfCek",
-    "likes": "5",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/-BERapUKAgE0tAR5xvE1DJn7FDJ2J-2BCoKd0ffXoOOla7VpNvnoxxidITJOLBfzQZJqA8BnF_IYRGM=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-17T12:39:19.252422Z"
-  },
-  {
     "id": "Ugkxu4Cs_JcbJiNZaCWqxcDmi5gjvkkUlnrO",
     "text": "You don't need a subscription to have busy skies! 💸 Whether you're sticking with the new FSLTL Static mode or finally braving that AIG install, there are still great free options. I’ve included a step-by-step AIG installation guide to save you the headache! Watch here: https://youtu.be/fvyn5-lf7UQ",
     "published_relative": "7 months ago",
@@ -364,19 +406,6 @@
     "scraped_at": "2026-12-16T16:52:38.400680Z"
   },
   {
-    "id": "UgkxnNNZFBXx1TLWzJCby831JbaRNsLwFsiz",
-    "text": "🛫 Simmer's Quick Check: You are on final approach in a strong left crosswind (270 degrees at 18 knots onto Runway 36). You are flying the Wing-Low (Sideslip) method into the flare.Which primary flight control inputs must you apply simultaneously to maintain runway centerline and track alignment?\n\n📺 Master the Flight Deck:Tired of sideloading your gear or veering into the grass during stormy landings? \n\nMaster the art of the crab-to-de-crab and sideslip techniques in our deep-dive crosswind tutorial!Watch the full guide here: [https://youtu.be/hzyEc7Xqwok",
-    "published_relative": "2 months ago",
-    "published_date": "2026-10-17",
-    "url": "https://www.youtube.com/post/UgkxnNNZFBXx1TLWzJCby831JbaRNsLwFsiz",
-    "likes": "5",
-    "comments": "2",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-16T16:52:38.400636Z"
-  },
-  {
     "id": "UgkxGEg3tHdEVhXAVncmxGQJLf4yTjbDpb49",
     "text": "🛫 Simmer's Quick Check:\nYou are navigating inbound to a VOR station with your OBS dialed to 090° and a TO flag displayed. You notice your CDI (Course Deviation Indicator) needle is deflected to the RIGHT.\nTo intercepTurn LEFT to 060° (30° left intercept angle)t and lock onto the desired inbound course, which heading adjustment should you make?\n\n📺 Master the Flight Deck:\nReady to turn off the GPS moving map and navigate purely by radio waves? Learn how to tune, identify, twist, and execute clean radial interceptions in our full VOR breakdown!\n\nWatch the full guide here: https://youtu.be/9oc8t3xcWek",
     "published_relative": "3 months ago",
@@ -388,22 +417,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-16T16:52:38.400567Z"
-  },
-  {
-    "id": "UgkxTNz19tJEt-gjx7rb4fAQK5lkBABJLJLC",
-    "text": "🚨 TONIGHT: Testing MSFS City Update 15 & the Piper M600!\n\nThe pilot is \"incapacitated\" but the aircraft has everything under control! 🛩️🤖\n\nTake a close look at the cockpit screenshot below—we’ve officially triggered the HALO Emergency Autoland system on the brand-new Expert Series Piper M600 by FSReborn! All three screens are locked in, the system says “EMERGENCY AUTOLAND ACTIVE - No Action Required,” and we are currently enroute to Chicago/Rockford Intl for an entirely automated, hands-free landing.\n\nWill it actually bring us down safely, or are we about to test the structural integrity of the Midwest photogrammetry? Let's find out together!\n\nBeyond pushing this advanced Garmin G3000 avionics suite to its absolute limits, we are flying deep into the American Heartland to review the massive new City Update 15. We'll be checking out the high-fidelity TIN upgrades for:\n\n- Chicago (including a nostalgic trip to the legendary Meigs Field!)\n- Minneapolis-St. Paul\n- Milwaukee\n\n🕒 Livestream Schedule\nTime: 19:30 CET (Europe Time)\n\nWhere: Right here on the channel!\n\nDrop a comment below: Have you picked up the Piper M600 yet, or are you waiting to see the final verdict tonight?\n\nSet your alarms, grab a drink, and I'll see you live in the flight deck at 19:30! ✈️👇\n\n#MSFS #CityUpdate15 #PiperM600 #FlightSimulator #Livestream",
-    "published_relative": "6 months ago",
-    "published_date": "2026-06-17",
-    "url": "https://www.youtube.com/post/UgkxTNz19tJEt-gjx7rb4fAQK5lkBABJLJLC",
-    "likes": "3",
-    "comments": "0",
-    "images": [
-      "https://yt3.ggpht.com/ApmN2j0KcJPFRx6oHYbeVO9QLJn4vwSqdd3BC4HRP0GQ8Zxyv8U1bT4z4Z33r8pNZzUbFYSaLA3xlro=s1280",
-      "https://yt3.ggpht.com/3OJ4c8ETesBtCHDAiTrTTWVZMbIYoP1LXH0S0f64wuNsUgwvyPwFGjgv1Ys6uCKbMP35wJHCg8SU-w=s1280"
-    ],
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-14T07:29:55.274786Z"
   },
   {
     "id": "UgkxsDDGY3wiVy2G81vVXm53W0g0XQZsCi0n",
@@ -419,19 +432,6 @@
     "video_id": null,
     "poll": null,
     "scraped_at": "2026-12-14T07:29:55.274749Z"
-  },
-  {
-    "id": "UgkxQ1Vl0oNoEwWlAQa_ZiPlh3L62jvxKCKT",
-    "text": "🛫 Simmer's Quick Check: You are climbing out of a busy airport and just passed the local Transition Altitude (TA). Your altimeter is currently set to the local QNH given by ATIS.\n\n​To ensure vertical separation from other aircraft operating at higher flight levels, what is your next immediate action on the barometric altimeter?\n\n​📺 Master the Flight Deck:\n\nEver wondered why flying on local QNH at high altitudes can lead to dangerous altimeter errors or airspace busts?\n\nWatch the full guide here: https://youtu.be/6nKqRSDbzyE",
-    "published_relative": "4 months ago",
-    "published_date": "2026-08-14",
-    "url": "https://www.youtube.com/post/UgkxQ1Vl0oNoEwWlAQa_ZiPlh3L62jvxKCKT",
-    "likes": "8",
-    "comments": "0",
-    "images": null,
-    "video_id": null,
-    "poll": null,
-    "scraped_at": "2026-12-12T05:29:18.446157Z"
   },
   {
     "id": "Ugkx2PjK6-XnqFTtTYUbj8PS_05OZCGRrgnA",
