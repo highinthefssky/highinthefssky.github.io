@@ -2,7 +2,7 @@
   "slug": "weekly-marketplace-updates",
   "title": "Weekly Marketplace Updates",
   "description": "Catch up on the latest additions to the MSFS marketplace each week — new aircraft, airports, liveries, scenery, and training missions.",
-  "thumbnail": "https://i.ytimg.com/vi/QTbtZbOBKdc/sddefault.jpg",
+  "thumbnail": "https://i.ytimg.com/vi/-dw6Y68M_NE/sddefault.jpg",
   "matchRules": {
     "titlePatterns": [
       "Weekly Update",
@@ -512,6 +512,7 @@
     "ZautuNYIebs",
     "YYzaq6rFKGU",
     "WXLDlwaOIX0",
-    "QTbtZbOBKdc"
+    "QTbtZbOBKdc",
+    "-dw6Y68M_NE"
   ]
 }
