@@ -14,6 +14,80 @@ scraper = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(scraper)
 
 
+class ScraperPostsTests(unittest.TestCase):
+    def make_tab(self, layout):
+        post = {
+            "backstagePostThreadRenderer": {
+                "post": {
+                    "backstagePostRenderer": {
+                        "postId": "test-post",
+                        "contentText": {"runs": [{"text": "A community update"}]},
+                    }
+                }
+            }
+        }
+        if layout == "sectionListRenderer":
+            content = {"contents": [{"itemSectionRenderer": {"contents": [post]}}]}
+        else:
+            content = {"contents": [{"richItemRenderer": {"content": post}}]}
+        return {"selected": True, "content": {layout: content}}
+
+    def test_finds_and_extracts_posts_from_legacy_and_rich_grid_tabs(self):
+        for layout in ("sectionListRenderer", "richGridRenderer"):
+            with self.subTest(layout=layout):
+                tab = self.make_tab(layout)
+                data = {"contents": {"twoColumnBrowseResultsRenderer": {"tabs": [
+                    {"tabRenderer": {"title": "Videos"}},
+                    {"tabRenderer": tab},
+                ]}}}
+                self.assertIs(scraper.find_community_tab(data), tab)
+                posts = scraper.extract_posts(tab)
+                self.assertEqual(len(posts), 1)
+                self.assertEqual(posts[0]["id"], "test-post")
+                self.assertEqual(posts[0]["text"], "A community update")
+
+    def test_recognizes_posts_tab_by_title_or_endpoint(self):
+        for metadata in (
+            {"title": "Posts"},
+            {"title": "Community"},
+            {"title": "Publicaciones", "endpoint": {"commandMetadata": {
+                "webCommandMetadata": {"url": "/@channel/posts"}
+            }}},
+        ):
+            with self.subTest(metadata=metadata):
+                tab = {**metadata, "content": {"richGridRenderer": {"contents": []}}}
+                data = {"contents": {"twoColumnBrowseResultsRenderer": {
+                    "tabs": [{"tabRenderer": tab}]
+                }}}
+                self.assertIs(scraper.find_community_tab(data), tab)
+
+    def test_requests_canonical_posts_url_and_extracts_response(self):
+        tab = self.make_tab("richGridRenderer")
+        data = {"contents": {"twoColumnBrowseResultsRenderer": {
+            "tabs": [{"tabRenderer": tab}]
+        }}}
+        response = Mock(
+            is_redirect=False,
+            text=f"<script>var ytInitialData = {json.dumps(data)};</script>",
+        )
+        for suffix in ("", "/", "/community", "/community/", "/posts", "/posts/"):
+            with self.subTest(suffix=suffix):
+                with patch.object(scraper.requests, "get", return_value=response) as get:
+                    posts = scraper.scrape_community("https://www.youtube.com/@channel" + suffix)
+                self.assertEqual(get.call_args.args[0], "https://www.youtube.com/@channel/posts")
+                self.assertEqual([post["id"] for post in posts], ["test-post"])
+
+    def test_missing_posts_tab_still_fails(self):
+        response = Mock(
+            is_redirect=False,
+            text='<script>var ytInitialData = {"contents": {}};</script>',
+        )
+        with patch.object(scraper.requests, "get", return_value=response):
+            with self.assertRaises(SystemExit) as error:
+                scraper.scrape_community()
+        self.assertEqual(error.exception.code, 1)
+
+
 class ScraperSecurityTests(unittest.TestCase):
     def test_restricts_channel_urls(self):
         for url in (
