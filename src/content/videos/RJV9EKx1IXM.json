@@ -1,0 +1,29 @@
+{
+  "videoId": "RJV9EKx1IXM",
+  "title": "Yaw, adverse yaw & yaw damper explained | MSFS A-Z (Y)",
+  "description": "Ever rolled into a turn in MSFS only to feel the nose swing the wrong way? Here's how yaw, adverse yaw, and the yaw damper (YD) actually work.\n\nIn episode Y (Yankee) of Microsoft Flight Simulator A to Z, we break down the third axis of flight—yaw—and why it matters from a Cessna 172 all the way up to swept-wing airliners. Using a small prop plane like the Cessna 172, you'll see how extra lift on the rising wing creates adverse yaw, pushing the slip/skid indicator off center on both analog gauges and the G1000. You'll also learn the \"step on the ball\" rule for coordinated turns, and where to toggle the auto-rudder piloting assistance setting if you're flying without rudder pedals. Then we jump into faster turboprops like the TBM and airliners to explain Dutch roll and why the dedicated yaw damper (YD) autopilot button feeds automatic rudder corrections—plus the practical rule of thumb for turning it on after takeoff and off before landing versus leaving it engaged all the way to touchdown.\n\n00:00 - What is yaw? (the third axis of flight)\n00:26 - Pitch, roll, and yaw explained\n00:36 - Adverse yaw and \"step on the ball\" in the Cessna 172\n01:18- Auto-rudder piloting assistance settings in MSFS\n01:39 - What is a yaw damper (YD) and Dutch roll?\n02:30 - When to turn the yaw damper on and off (turboprops vs airliners)\n02:59 - Catch up on X (crossfeed) before the Z finale\n\n✈️ About This Series\nThe MSFS Alphabet is designed to help you become a better virtual pilot, one letter at a time. From Ailerons to Zero‑Fuel Weight, we break down the aviation concepts, physics, and systems every flight simmer should understand.\n\n🌐 More Flight Sim Guides & Tools: https://highintheflightsimsky.nl\n💬 Join the HFS Sky Lounge Discord: https://discord.gg/J3tZyhceUM",
+  "thumbnail": "https://i.ytimg.com/vi/RJV9EKx1IXM/sddefault.jpg",
+  "thumbnailMedium": "https://i.ytimg.com/vi/RJV9EKx1IXM/mqdefault.jpg",
+  "publishedAt": "2026-12-22T19:00:33.000Z",
+  "duration": 201,
+  "viewCount": 142,
+  "tags": [
+    "microsoft flight simulator",
+    "msfs a to z",
+    "msfs alphabet",
+    "yaw explained",
+    "adverse yaw",
+    "yaw damper",
+    "yd button autopilot",
+    "dutch roll",
+    "step on the ball",
+    "slip skid indicator",
+    "cessna 172 g1000",
+    "tbm yaw damper",
+    "auto rudder msfs",
+    "coordinated turn msfs",
+    "flight sim tutorial",
+    "aviation terms explained"
+  ],
+  "featured": false
+}
