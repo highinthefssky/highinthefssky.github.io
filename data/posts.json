@@ -3,7 +3,7 @@
     "id": "UgkxH9LwjRvVuVrTchg04Qgiy9SKYONtqoX0",
     "text": "",
     "published_relative": "2 months ago",
-    "published_date": "2026-10-24",
+    "published_date": "2026-10-25",
     "url": "https://www.youtube.com/post/UgkxH9LwjRvVuVrTchg04Qgiy9SKYONtqoX0",
     "likes": "3",
     "comments": "0",
@@ -12,13 +12,13 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-23T22:41:27.986681Z"
+    "scraped_at": "2026-12-24T05:28:30.424882Z"
   },
   {
     "id": "UgkxnUl7PCImi7MAIoFB8M1w_UXFIjI8ErxS",
     "text": "✈️ Flight Deck Cheat Sheet: The 3:1 Rule for Top of Descent (TOD)\n\nStruggling to calculate your descent without an active VNAV profile? Whether you fly a steam-gauge Cessna, a modern turboprop, or an airliner, the classic 3:1 rule guarantees you never end up 5,000 ft too high on final.\n\n📌 Key Takeaways:\n\nThe Distance Formula (Altitude to Lose × 3): Drop the last three zeros of your altitude to lose, then multiply by 3. If you are cruising at FL240 and need to enter the pattern at 2,000 ft (22,000 ft to lose: 22 × 3), your Top of Descent is 66 nautical miles out.\n\nThe Descent Rate Formula (Groundspeed × 5): Take your current groundspeed and multiply by 5 (or divide by 2 and add a zero). At a 240-knot groundspeed, aim for roughly 1,200 fpm on the vertical speed indicator.\n\nThe Buffer Factor: Always add 5 to 10 nautical miles to your calculated TOD distance to comfortably decelerate and configure flaps/gear before reaching the initial approach fix.\n\n📺 Watch the full breakdown in action: https://youtu.be/MCbT-90kDl8",
     "published_relative": "2 months ago",
-    "published_date": "2026-10-24",
+    "published_date": "2026-10-25",
     "url": "https://www.youtube.com/post/UgkxnUl7PCImi7MAIoFB8M1w_UXFIjI8ErxS",
     "likes": "9",
     "comments": "0",
@@ -27,13 +27,13 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-23T22:41:27.986658Z"
+    "scraped_at": "2026-12-24T05:28:30.424863Z"
   },
   {
     "id": "UgkxY651OLb96KWK9TDgIdyzRFq4G7705Imu",
     "text": "✈️ Staring up at 300 identical switches on an airliner overhead panel? Stop memorizing individual buttons!\n\nWhether you're stepping into the Fenix A320, PMDG 737, or any modern airliner in MSFS, real pilots don't flip through a 40-step checklist to find a fuel pump. They use the \"Dark Cockpit\" philosophy and a logical top-to-bottom \"Spine\" flow.\n\nHere is your quick-reference Overhead Panel SOP Cheat Sheet:\n🟢 The \"Dark Cockpit\" Rule: If a switch is unlit, it’s aligned, automatic, and happy. Leave it alone!\n🌈 Color Cadence: Dark (normal) | Blue (temporary/APU) | White (overridden/OFF) | Amber (caution) | Red (emergency).\n🧠 The Spine Layout: Fire/Hydraulics ➡️ Fuel ➡️ Electrical Heart ➡️ Air Conditioning/Bleeds ➡️ Lighting Brim.\n🚫 The Big Trap: Never touch red-guarded switches like the IDG Disconnect in flight—it’s physically irreversible!\n\n🎥 Watch the full breakdown and master your cold-and-dark power-up flow in under 2 minutes:\n👉 https://youtu.be/g5awgjo-KHQ\n\nWhich cockpit felt like an absolute maze the first time you sat in it: the classic toggle switchboard on the 737 or the push-button grid on the Airbus? Let me know below! 👇",
     "published_relative": "2 months ago",
-    "published_date": "2026-10-24",
+    "published_date": "2026-10-25",
     "url": "https://www.youtube.com/post/UgkxY651OLb96KWK9TDgIdyzRFq4G7705Imu",
     "likes": "4",
     "comments": "0",
@@ -42,26 +42,26 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-23T22:41:27.986641Z"
+    "scraped_at": "2026-12-24T05:28:30.424840Z"
   },
   {
     "id": "UgkxbRQaJz_I0Hc7JUJ6_1YY-TKEFHzg_7M7",
     "text": "You step into a cold-and-dark cockpit of an airliner you've never flown before. Instead of staring blankly at hundreds of switches or memorizing a 20-page checklist, what is the golden scanning rule used by real-world crews to power up the overhead panel logically?\n\n📺 Master the Flight Deck:\nStop hunting for switches one by one. Once you understand the systematic flow pattern shared across Boeing, Airbus, and regional jets, you can get any airliner powered up in under 2 minutes.\n\n\nWatch the full guide here: https://youtu.be/g5awgjo-KHQ",
     "published_relative": "2 months ago",
-    "published_date": "2026-10-24",
+    "published_date": "2026-10-25",
     "url": "https://www.youtube.com/post/UgkxbRQaJz_I0Hc7JUJ6_1YY-TKEFHzg_7M7",
     "likes": "1",
     "comments": "2",
     "images": null,
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-23T22:41:27.986621Z"
+    "scraped_at": "2026-12-24T05:28:30.424808Z"
   },
   {
     "id": "UgkxsWUJOf_wkIU3mALmnC1g_TEJ8Z0fwWvJ",
     "text": "🚁 NEW VIDEO + HALLOWEEN SALE ANNOUNCEMENT! 🎃\n\nI took the incredible Mi-2 Hoplite by Digital Aeronautics out for a spin in full VR using the Pimax Crystal Light!\n\nFrom walking around the exterior to see every rivet and heat effect, to inspecting the fully modeled cockpit panels, switches, and taking it on a low-level run over Warsaw—the level of detail and immersion in this classic Soviet workhorse is truly next-level.\n\n📺 Watch the full VR first look & flight test here:\n\n👉 https://youtu.be/bSNoYJDRMl4\n\n🎁 Special 30% OFF Halloween Sale! 🎃\n\nRemember the surprise I hinted at in the video? Here it is! Digital Aeronautics is running a special Halloween discount:\n\n🗓️ Dates: 30.10 – 13.11   \n💥 Discount: 30% OFF for both MSFS 2020 & MSFS 2024!   \n🛒 Available at: Aerosoft, Contrail, iniBuilds, JustFlight, Orbx, SimMarket, as well as the MSFS 2020 in-sim Marketplace!   \n\nIf you've been looking to add a character-packed, detailed helicopter to your hangar—especially for VR—now is the perfect time to pick it up.\n\nCheck out the video, let me know what you think in the comments, and see you in the skies! ✈️🚁",
     "published_relative": "1 month ago",
-    "published_date": "2026-11-23",
+    "published_date": "2026-11-24",
     "url": "https://www.youtube.com/post/UgkxsWUJOf_wkIU3mALmnC1g_TEJ8Z0fwWvJ",
     "likes": "0",
     "comments": "0",
@@ -70,13 +70,13 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-23T22:41:27.986595Z"
+    "scraped_at": "2026-12-24T05:28:30.424795Z"
   },
   {
     "id": "UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
     "text": "✈️ Flight Deck Cheat Sheet: How to Bleed Off Energy on Descent\n\nEver find yourself screaming down the glidepath at 250 knots with idle thrust and speedbrakes deployed, wondering why the plane refuses to slow down? Energy management is one of the hardest skills to master in the sim—especially when simulator flight models and atmospheric drag get updated.\n\n📌 Key Takeaways:\n\nRule of 3 (Descent Planning): Multiply your altitude loss needed (in thousands of feet) by 3 to find your Top of Descent (TOD) distance in nautical miles. Add 5–10 NM extra purely for deceleration to 250 kts below 10,000 ft.\n\nLevel Off to Slow Down: If you are high and fast, do not try to descend and decelerate at the same time. Level off momentarily, trade altitude stability for airspeed decay, and configure flaps before pitching down again.\n\nDirty Before Steep: Extending the first stage of flaps or gear creates far more parasite drag at lower speeds than relying purely on speedbrakes at high IAS.\n\n📺 Watch the full breakdown on flight model drag changes and descent handling: https://youtu.be/Aav-AAqWFCA",
     "published_relative": "1 month ago",
-    "published_date": "2026-11-23",
+    "published_date": "2026-11-24",
     "url": "https://www.youtube.com/post/UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
     "likes": "6",
     "comments": "0",
@@ -85,26 +85,26 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-23T22:41:27.986558Z"
+    "scraped_at": "2026-12-24T05:28:30.424779Z"
   },
   {
     "id": "UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
     "text": "You are planning an IFR flight into your destination airport and spot this line in the briefing package:Q) ... /QMRLC/ ... A) EGLL ... E) RWY 09R/27L CLSD DUE WIP\n\nWhat does this NOTAM mean for your arrival planning?\n\n📺 Master the Flight Deck:\nDon't let cryptic abbreviations ruin a 2-hour flight. Decode runway closures, taxiway outages, and unserviceable NAVAIDs before you push back.\nWatch the full 30-second decode guide here: https://youtu.be/gOFnS4pz0ww",
     "published_relative": "1 month ago",
-    "published_date": "2026-11-23",
+    "published_date": "2026-11-24",
     "url": "https://www.youtube.com/post/UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
     "likes": "0",
     "comments": "0",
     "images": null,
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-23T22:41:27.986507Z"
+    "scraped_at": "2026-12-24T05:28:30.424757Z"
   },
   {
     "id": "UgkxAdgnKiL2nvj8NU3ig4mjHMwArx-HoZB3",
     "text": "✈️ Flight Deck Cheat Sheet: Decoding Wind & Altimeter Traps in METARs\n\nLooking at METAR KJFK 201851Z 31015G25KT 270V350 10SM BKN040 18/09 A2992? Misreading just one group can mean the difference between a butter landing and a runway excursion with a severe crosswind.\n\n📌 Key Takeaways:\n\nTrue vs. Magnetic Winds: METAR wind reports are referenced to True North (\"If you read it, it's True\"). When ATC gives you runway surface winds over the radio, they are referenced to Magnetic North (\"If you hear it, it's Magnetic\").\n\nVariable Wind Spreads (270V350): Don't just plan for the mean direction (310°). Watch the swing—your headwind can instantly turn into a strong gusting crosswind component right at flare height.\n\nAltimeter Settings (A2992 vs Q1013): In North America, pressure is given in inches of mercury (A2992 = 29.92 inHg). Overseas, it's given in Hectopascals/QNH (e.g., Q1013). Setting 29.92 when local QNH is 1002 hPa can put your indicated altitude hundreds of feet off from true terrain elevation!\n\n📺 Watch the full breakdown to avoid critical approach mistakes: https://youtu.be/Sb4PHX2yQ2Q",
     "published_relative": "1 month ago",
-    "published_date": "2026-11-23",
+    "published_date": "2026-11-24",
     "url": "https://www.youtube.com/post/UgkxAdgnKiL2nvj8NU3ig4mjHMwArx-HoZB3",
     "likes": "7",
     "comments": "2",
@@ -113,7 +113,7 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-23T22:41:27.986448Z"
+    "scraped_at": "2026-12-24T05:28:30.424726Z"
   },
   {
     "id": "UgkxmXp9kg_FPWEPK-z0kvPoAWnSI4eU2_DX",
