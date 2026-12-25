@@ -1,0 +1,29 @@
+{
+  "videoId": "dgIKnWFJOtU",
+  "title": "Check wind and FPS hands-free in MSFS 2024",
+  "description": "Check live wind, FPS, and VRAM hands-free in MSFS 2024 with SimVoice Copilot's free tier—no Developer Mode or VR headset lifting needed.\nGet SimVoice Copilot here: https://simvoicecopilot.com/hitfs\n\nMost voice control add-ons in Microsoft Flight Simulator only flip switches or tune radios. SimVoice Copilot reads live simulator variables (SimVars) straight out of MSFS 2024 and speaks them back to you in real time. In this guide, I put the permanent free tier to the test—which includes 5 custom callouts and 10 voice commands—and walk through setting up combined SimConnect wind direction and speed, frame rate (FPS) callouts, and push-to-talk (PTT) bindings on your yoke or stick. We also test instant system callouts like GPU load and VRAM usage so you can spot stutters and bottlenecks directly inside your VR headset without touching Task Manager or breaking your approach flow.\n\n⏱️ Chapters\n00:00 - Live wind and FPS demo on short final\n00:24 - What makes SimVoice Copilot's free tier different\n01:05 - How SimVars and push-to-talk bindings work\n01:51 - Setting up combined wind direction and speed callouts\n03:49 - Configuring live FPS voice callouts\n04:32 - In-flight test: wind, FPS, GPU, and VRAM callouts\n06:06 - Best ways to fill your 5 free callout slots\n06:38 - Honest verdict for single monitor and VR pilots\n\n🔗 Connect with the channel\n- Subscribe for more Addon spotlight: https://bit.ly/4mNhcXo\n- Join our Discord / Community: https://discord.gg/J3tZyhceUM",
+  "thumbnail": "https://i.ytimg.com/vi/dgIKnWFJOtU/sddefault.jpg",
+  "thumbnailMedium": "https://i.ytimg.com/vi/dgIKnWFJOtU/mqdefault.jpg",
+  "publishedAt": "2026-12-24T19:00:27.000Z",
+  "duration": 437,
+  "viewCount": 361,
+  "tags": [
+    "MSFS 2024",
+    "SimVoice Copilot",
+    "Microsoft Flight Simulator 2024",
+    "MSFS 2024 VR",
+    "MSFS SimVars",
+    "SimConnect wind callout",
+    "MSFS 2024 FPS counter",
+    "hands free voice control MSFS",
+    "flight sim voice control",
+    "MSFS 2024 free add-ons",
+    "VR flight sim tips",
+    "MSFS VRAM usage",
+    "MSFS 2024 performance",
+    "SimVoice Copilot tutorial",
+    "MSFS 2024 callouts",
+    "flight simulator VR setup"
+  ],
+  "featured": false
+}
