@@ -1,0 +1,29 @@
+{
+  "videoId": "2o1jAZXvpfc",
+  "title": "Fix FSLTL FPS drops in MSFS 2024 (tested in 2D & VR)",
+  "description": "Fix FSLTL FPS drops and double-spawning planes in MSFS 2024 without emptying your airports. I benchmarked 4 FSLTL presets at EHAM in 2D and VR—plus a free tool that shrinks 55.9 GB of 4K liveries down to 5.9 GB.\n\nIf you just installed the FSLTL standalone installer and pressed Enter through the default console settings, you're likely hammering your CPU main thread with invisible aircraft 150 km away. In this guide, I walk through the exact MSFS 2024 online, graphics, and VR traffic settings you must disable first to prevent double spawns, then break down every FSLTL injector slider by CPU vs. GPU/VRAM impact. Using controlled 60-second CapFrameX captures (with MsBetweenDisplayChange enabled for DLSS Frame Generation) at Amsterdam Airport Schiphol (EHAM) in the Airbus A320, I compare No Traffic, FSLTL Defaults, my Tuned Sweet Spot, a High-End Busy Hub stress test, and a Pimax Crystal Super VR preset. You'll also get two bonus injector tips (FlightPlanDB API key routing and toolbar traffic clearing) plus a step-by-step walkthrough of FSLTL Downscaler to drop 4K liveries to 1024px and save roughly 50 GB of SSD space and VRAM.\n\n⏱️ Chapters\n00:00 - Why default FSLTL kills FPS at EHAM\n00:54 - MSFS 2024 traffic settings to turn off (2D & VR)\n02:13 - Launching the FSLTL injector web interface\n02:52 - CPU heavy hitters (IFR, VFR & injection radius)\n03:50 - GPU, VRAM & settings to leave alone\n04:53 - Controlled CapFrameX benchmark setup at Schiphol\n06:40 - 2D benchmark results (default vs tuned sweet spot)\n08:25 - High-end busy hub & Pimax Crystal Super VR results\n09:54 - FSLTL preset cheat sheet (screenshot this)\n10:25 - Two bonus tips (FlightPlanDB API & toolbar clear)\n10:56 - Shrink FSLTL from 55.9 GB to 5.9 GB (FSLTL Downscaler)\n13:17 - Important warning: do not click repair!\n\n🛠️ Tools mentioned in this video\n- FSLTL Downscaler (Flightsim.to): https://flightsim.to/addon/119267/fsltl-downscaler-smaller-fsltl-textures-more-fps-in-msfs-2024\n\n🔗 Connect with the channel\n- Subscribe for more Tutorials: https://bit.ly/34eNWDP\n- Join our Discord / Community: https://discord.gg/J3tZyhceUM",
+  "thumbnail": "https://i.ytimg.com/vi/2o1jAZXvpfc/sddefault.jpg",
+  "thumbnailMedium": "https://i.ytimg.com/vi/2o1jAZXvpfc/mqdefault.jpg",
+  "publishedAt": "2026-12-26T19:00:23.000Z",
+  "duration": 888,
+  "viewCount": 7497,
+  "tags": [
+    "FSLTL MSFS 2024",
+    "FSLTL best settings MSFS 2024",
+    "MSFS 2024 traffic performance",
+    "FSLTL FPS fix",
+    "FSLTL VR settings",
+    "Pimax Crystal Super MSFS 2024",
+    "FSLTL Downscaler",
+    "FSLTL 4K to 1024",
+    "MSFS 2024 Schiphol EHAM",
+    "FSLTL standalone installer",
+    "MSFS 2024 double spawning planes",
+    "FSLTL injector settings",
+    "CapFrameX MSFS 2024 benchmark",
+    "FlightPlanDB API key FSLTL",
+    "MSFS 2024 VRAM optimization",
+    "High in the FlightSim Sky"
+  ],
+  "featured": false
+}
