@@ -1,7 +1,7 @@
 ---
 title: "You step into a cold-and-dark cockpit of an airliner you've never flown before"
 description: "You step into a cold-and-dark cockpit of an airliner you've never flown before. Instead of staring blankly at hundreds of switches or memorizing a 20-page check"
-publishedAt: "2026-10-29"
+publishedAt: "2026-10-30"
 tags: ["community", "youtube"]
 draft: false
 ---
@@ -15,4 +15,4 @@ Stop hunting for switches one by one. Once you understand the systematic flow pa
 Watch the full guide here: https://youtu.be/g5awgjo-KHQ
 
 Original post: https://www.youtube.com/post/UgkxbRQaJz_I0Hc7JUJ6_1YY-TKEFHzg_7M7
-Likes: 1 | Comments: 2
+Likes: 1 | Comments: 0
