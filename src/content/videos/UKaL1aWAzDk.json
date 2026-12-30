@@ -1,0 +1,29 @@
+{
+  "videoId": "UKaL1aWAzDk",
+  "title": "Zulu time in MSFS 2024: stop spawning in the dark",
+  "description": "Stop spawning in pitch-black darkness in MSFS 2024 by mastering Zulu time (UTC) across METAR reports, SimBrief, and the World Map time slider.\nIn the grand finale of MSFS A to Z, Z is for Zulu time—the single shared clock that keeps every flight plan, weather report, and cockpit in sync.\n\nHave you ever loaded up a flight in Microsoft Flight Simulator 2024 expecting broad daylight and matching live weather, only to spawn on the runway in the dark because you read the wrong clock? Aviation uses Coordinated Universal Time (UTC)—known phonetically as Zulu—so ATC clearances, weather stations, and international flights never get tripped up by local time zones or daylight saving time shifts.\n\nIn this video, we break down the three places where Zulu time trips simmers up most often: decoding the six-digit DDHHMMZ timestamp on every METAR, avoiding local-time input mistakes in SimBrief (such as Central European UTC+1 in winter vs. UTC+2 in summer) that throw off winds aloft and fuel burn, and matching the MSFS 2024 World Map time slider to your flight plan within the roughly 24-hour historic live weather window. We also check where to read UTC inside the cockpit on the Garmin G1000, G3000, and Airbus A320 panel clock, wrapping up with a simple 4-step pre-flight workflow you can use before every departure.\n\n⏱️ Chapters\n00:00 - Why you spawn in the dark (MSFS A-Z finale)\n00:32 - Decoding the Z in METAR weather reports\n01:22 - SimBrief UTC vs. local time and daylight saving\n01:56 - MSFS 2024 time slider and historic live weather\n02:27 - Reading Zulu time on G1000, G3000, and A320 clocks\n02:47 - 4-step pre-flight Zulu time workflow\n03:08 - Wrapping up the MSFS A-Z series\n\n✈️ About This Series\nThe MSFS Alphabet is designed to help you become a better virtual pilot, one letter at a time. From Ailerons to Zero‑Fuel Weight, we break down the aviation concepts, physics, and systems every flight simmer should understand.\n\n🌐 More Flight Sim Guides & Tools: https://highintheflightsimsky.nl\n💬 Join the HFS Sky Lounge Discord: https://discord.gg/J3tZyhceUM",
+  "thumbnail": "https://i.ytimg.com/vi/UKaL1aWAzDk/sddefault.jpg",
+  "thumbnailMedium": "https://i.ytimg.com/vi/UKaL1aWAzDk/mqdefault.jpg",
+  "publishedAt": "2026-12-29T19:00:02.000Z",
+  "duration": 213,
+  "viewCount": 650,
+  "tags": [
+    "MSFS 2024",
+    "Microsoft Flight Simulator 2024",
+    "Zulu time",
+    "UTC aviation",
+    "MSFS A to Z",
+    "MSFS Alphabet",
+    "METAR Zulu time",
+    "SimBrief UTC",
+    "MSFS 2024 time slider",
+    "MSFS 2024 live weather",
+    "G1000 UTC clock",
+    "G3000 UTC",
+    "A320 cockpit clock",
+    "flight sim tutorial",
+    "aviation time zones",
+    "daylight saving aviation"
+  ],
+  "featured": false
+}

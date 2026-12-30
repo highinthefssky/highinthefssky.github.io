@@ -2,7 +2,7 @@
   "slug": "msfs-a-to-z",
   "title": "MSFS A to Z",
   "description": "The MSFS Alphabet series — become a better virtual pilot one letter at a time. From Ailerons to Zero-Fuel Weight, covering primary flight controls and technical terms you need to know.",
-  "thumbnail": "https://i.ytimg.com/vi/RJV9EKx1IXM/sddefault.jpg",
+  "thumbnail": "https://i.ytimg.com/vi/UKaL1aWAzDk/sddefault.jpg",
   "matchRules": {
     "titlePatterns": [
       "^[A-Z] is for",
@@ -61,6 +61,7 @@
     "iGZPZKH-vF8",
     "u768dKR9sLQ",
     "xfndqr8w9T0",
-    "RJV9EKx1IXM"
+    "RJV9EKx1IXM",
+    "UKaL1aWAzDk"
   ]
 }
