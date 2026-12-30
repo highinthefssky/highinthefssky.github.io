@@ -12,7 +12,7 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-30T13:52:29.129189Z"
+    "scraped_at": "2026-12-30T23:24:41.227019Z"
   },
   {
     "id": "UgkxnUl7PCImi7MAIoFB8M1w_UXFIjI8ErxS",
@@ -27,7 +27,7 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-30T13:52:29.129163Z"
+    "scraped_at": "2026-12-30T23:24:41.226994Z"
   },
   {
     "id": "UgkxY651OLb96KWK9TDgIdyzRFq4G7705Imu",
@@ -42,7 +42,7 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-30T13:52:29.129141Z"
+    "scraped_at": "2026-12-30T23:24:41.226971Z"
   },
   {
     "id": "UgkxbRQaJz_I0Hc7JUJ6_1YY-TKEFHzg_7M7",
@@ -55,7 +55,7 @@
     "images": null,
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-30T13:52:29.129119Z"
+    "scraped_at": "2026-12-30T23:24:41.226950Z"
   },
   {
     "id": "UgkxsWUJOf_wkIU3mALmnC1g_TEJ8Z0fwWvJ",
@@ -70,13 +70,13 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-30T13:52:29.129100Z"
+    "scraped_at": "2026-12-30T23:24:41.226931Z"
   },
   {
     "id": "UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
     "text": "✈️ Flight Deck Cheat Sheet: How to Bleed Off Energy on Descent\n\nEver find yourself screaming down the glidepath at 250 knots with idle thrust and speedbrakes deployed, wondering why the plane refuses to slow down? Energy management is one of the hardest skills to master in the sim—especially when simulator flight models and atmospheric drag get updated.\n\n📌 Key Takeaways:\n\nRule of 3 (Descent Planning): Multiply your altitude loss needed (in thousands of feet) by 3 to find your Top of Descent (TOD) distance in nautical miles. Add 5–10 NM extra purely for deceleration to 250 kts below 10,000 ft.\n\nLevel Off to Slow Down: If you are high and fast, do not try to descend and decelerate at the same time. Level off momentarily, trade altitude stability for airspeed decay, and configure flaps before pitching down again.\n\nDirty Before Steep: Extending the first stage of flaps or gear creates far more parasite drag at lower speeds than relying purely on speedbrakes at high IAS.\n\n📺 Watch the full breakdown on flight model drag changes and descent handling: https://youtu.be/Aav-AAqWFCA",
-    "published_relative": "1 month ago",
-    "published_date": "2026-11-30",
+    "published_relative": "2 months ago",
+    "published_date": "2026-10-31",
     "url": "https://www.youtube.com/post/UgkxK5d7BiNvQqpA-eX6WNmSEI4QHew1QfOK",
     "likes": "6",
     "comments": "0",
@@ -85,7 +85,7 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-30T13:52:29.129073Z"
+    "scraped_at": "2026-12-30T23:24:41.226908Z"
   },
   {
     "id": "UgkxvzCxH_7wnR-XaBdUbPfGz-OlbXAjaHTZ",
@@ -98,7 +98,7 @@
     "images": null,
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-30T13:52:29.129033Z"
+    "scraped_at": "2026-12-30T23:24:41.226877Z"
   },
   {
     "id": "UgkxAdgnKiL2nvj8NU3ig4mjHMwArx-HoZB3",
@@ -113,7 +113,7 @@
     ],
     "video_id": null,
     "poll": null,
-    "scraped_at": "2026-12-30T13:52:29.128942Z"
+    "scraped_at": "2026-12-30T23:24:41.226837Z"
   },
   {
     "id": "UgkxmXp9kg_FPWEPK-z0kvPoAWnSI4eU2_DX",
